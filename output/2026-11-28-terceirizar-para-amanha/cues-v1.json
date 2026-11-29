@@ -1,0 +1,198 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.56,
+  "pose": "neutral",
+  "preset": "StickFoco",
+  "texto_tela": "VOCÊ NÃO\nPROCRASTINA."
+ },
+ {
+  "start": 1.56,
+  "end": 3.13,
+  "pose": "pointing",
+  "preset": "StickFoco",
+  "texto_tela": "VOCÊ\nTERCEIRIZA."
+ },
+ {
+  "start": 3.13,
+  "end": 5.76,
+  "pose": "thinking",
+  "preset": "StickFoco",
+  "texto_tela": "\"AMANHÃ EU\nCOMEÇO\""
+ },
+ {
+  "start": 5.76,
+  "end": 8.29,
+  "pose": "transition",
+  "preset": "StickFoco",
+  "texto_tela": "PARA OUTRA\nPESSOA."
+ },
+ {
+  "start": 8.29,
+  "end": 9.79,
+  "pose": "calm",
+  "preset": "StickFoco",
+  "texto_tela": "O SEU EU\nDE AMANHÃ."
+ },
+ {
+  "start": 9.79,
+  "end": 13.94,
+  "pose": "calm",
+  "preset": "StickFoco",
+  "texto_tela": "MAIS DISCIPLINADA.\nMAIS DESCANSADA.\nMAIS FORTE."
+ },
+ {
+  "start": 13.94,
+  "end": 17.06,
+  "pose": "impact",
+  "preset": "StickFoco",
+  "texto_tela": "UM ESTRANHO."
+ },
+ {
+  "start": 17.06,
+  "end": 19.39,
+  "pose": "thinking",
+  "preset": "StickFoco",
+  "texto_tela": "PROMETER\nPOR ELE."
+ },
+ {
+  "start": 19.39,
+  "end": 20.98,
+  "pose": "neutral",
+  "preset": "ContrasteDuplo",
+  "texto_tela": "SEM CUSTO."
+ },
+ {
+  "start": 20.98,
+  "end": 22.44,
+  "pose": "neutral",
+  "preset": "ContrasteDuplo",
+  "texto_tela": "SEM CUSTO.\nSÓ ALÍVIO."
+ },
+ {
+  "start": 22.44,
+  "end": 24.03,
+  "pose": "calm",
+  "preset": "ContrasteDuplo",
+  "texto_tela": "ALÍVIO: AGORA."
+ },
+ {
+  "start": 24.03,
+  "end": 25.57,
+  "pose": "calm",
+  "preset": "ContrasteDuplo",
+  "texto_tela": "ALÍVIO: AGORA.\nCONTA: DEPOIS."
+ },
+ {
+  "start": 25.57,
+  "end": 27.23,
+  "pose": "transition",
+  "preset": "TransicaoCorte",
+  "texto_tela": "QUANDO O\nAMANHÃ CHEGA..."
+ },
+ {
+  "start": 27.23,
+  "end": 28.73,
+  "pose": "pointing",
+  "preset": "StickFoco",
+  "texto_tela": "O ESTRANHO\nÉ VOCÊ."
+ },
+ {
+  "start": 28.73,
+  "end": 29.79,
+  "pose": "neutral",
+  "preset": "TransicaoCorte",
+  "texto_tela": "CANSADO."
+ },
+ {
+  "start": 29.79,
+  "end": 31.05,
+  "pose": "neutral",
+  "preset": "TransicaoCorte",
+  "texto_tela": "SEM VONTADE."
+ },
+ {
+  "start": 31.05,
+  "end": 32.99,
+  "pose": "thinking",
+  "preset": "StickFoco",
+  "texto_tela": "A MESMA\nDESCULPA."
+ },
+ {
+  "start": 32.99,
+  "end": 35.45,
+  "pose": "transition",
+  "preset": "StickFoco",
+  "texto_tela": "REPASSA\nDE NOVO."
+ },
+ {
+  "start": 35.45,
+  "end": 37.1,
+  "pose": null,
+  "preset": "PainelTexto",
+  "texto_tela": "NÃO É\nPREGUIÇA."
+ },
+ {
+  "start": 37.1,
+  "end": 39.18,
+  "pose": "impact",
+  "preset": "StickFoco",
+  "texto_tela": "CONTABILIDADE\nFRAUDADA."
+ },
+ {
+  "start": 39.18,
+  "end": 41.51,
+  "pose": "thinking",
+  "preset": "StickFoco",
+  "texto_tela": "NÃO É FORÇA\nDE VONTADE."
+ },
+ {
+  "start": 41.51,
+  "end": 44.87,
+  "pose": "pointing",
+  "preset": "StickFoco",
+  "texto_tela": "DÍVIDAS DE ALGUÉM\nQUE NÃO EXISTE."
+ },
+ {
+  "start": 44.87,
+  "end": 48.26,
+  "pose": "neutral",
+  "preset": "StickFoco",
+  "texto_tela": "NINGUÉM VAI\nAPARECER."
+ },
+ {
+  "start": 48.26,
+  "end": 50.76,
+  "pose": "pointing",
+  "preset": "StickFoco",
+  "texto_tela": "SÓ O EU DE\nAGORA EXECUTA."
+ },
+ {
+  "start": 50.76,
+  "end": 52.31,
+  "pose": "thinking",
+  "preset": "StickFoco",
+  "texto_tela": "SE A TAREFA\nIMPORTA..."
+ },
+ {
+  "start": 52.31,
+  "end": 54.03,
+  "pose": "calm",
+  "preset": "StickFoco",
+  "texto_tela": "NÃO TEM DONO\nAMANHÃ."
+ },
+ {
+  "start": 54.03,
+  "end": 55.66,
+  "pose": "impact",
+  "preset": "StickFoco",
+  "texto_tela": "TEM DONO\nAGORA."
+ },
+ {
+  "start": 55.66,
+  "end": 57.0,
+  "pose": "calm",
+  "preset": "PainelTexto",
+  "texto_tela": "VOCÊ SABE\nQUEM É."
+ }
+]

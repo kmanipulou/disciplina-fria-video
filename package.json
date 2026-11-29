@@ -1,0 +1,8 @@
+{
+  "name": "disciplina-fria-video",
+  "private": true,
+  "description": "Motor de render (canvas + Playwright) do Disciplina Fria",
+  "dependencies": {
+    "playwright-core": "1.49.1"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "guia": "assets/brand/guia-de-estilo.md",
+  "padrao_nome": "personagem_<pose>_<emocao>_vNN",
+  "poses": [
+    {
+      "id": "neutral",
+      "arquivo": "neutral.png",
+      "descricao": "perfil, de pé, braços fora do quadro",
+      "emocao": "neutra, fria",
+      "aderecos": [],
+      "enquadramento": "busto, perfil voltado à esquerda",
+      "traco_px": 16,
+      "origem": "original"
+    },
+    {
+      "id": "thinking",
+      "arquivo": "thinking.png",
+      "descricao": "3/4, mão no queixo",
+      "emocao": "análise, dúvida",
+      "aderecos": [],
+      "enquadramento": "busto 3/4, mão em primeiro plano",
+      "traco_px": 16,
+      "origem": "original"
+    },
+    {
+      "id": "pointing",
+      "arquivo": "pointing.png",
+      "descricao": "frente, dedo apontado para a câmera em escorço",
+      "emocao": "acusação, confronto",
+      "aderecos": [],
+      "enquadramento": "busto frontal, mão grande à esquerda",
+      "traco_px": 12,
+      "origem": "original"
+    },
+    {
+      "id": "calm",
+      "arquivo": "calm.png",
+      "descricao": "frente, duas palmas levantadas (nome enganoso)",
+      "emocao": "defensiva, desculpa, rendição",
+      "aderecos": [],
+      "enquadramento": "busto frontal, mãos nas laterais",
+      "traco_px": 12,
+      "origem": "original"
+    },
+    {
+      "id": "impact",
+      "arquivo": "impact.png",
+      "descricao": "perfil, fumando (nome enganoso)",
+      "emocao": "frieza, alívio",
+      "aderecos": [
+        "cigarro",
+        "fumaca"
+      ],
+      "enquadramento": "busto perfil, mão no rosto",
+      "traco_px": 16,
+      "origem": "original",
+      "fumaca": [
+        0.155,
+        0.43
+      ]
+    },
+    {
+      "id": "transition",
+      "arquivo": "transition.png",
+      "descricao": "3/4, fumando (quase igual a impact)",
+      "emocao": "pausa, reflexão",
+      "aderecos": [
+        "cigarro",
+        "fumaca"
+      ],
+      "enquadramento": "busto 3/4, mão no rosto",
+      "traco_px": 17,
+      "origem": "original",
+      "fumaca": [
+        0.15,
+        0.44
+      ]
+    },
+    {
+      "id": "personagem_perfil-cigarro_frieza_v01",
+      "arquivo": "personagem_perfil-cigarro_frieza_v01.png",
+      "descricao": "perfil (neutral) com cigarro na boca e fumaça subindo; sem mão",
+      "emocao": "frieza, desdém",
+      "aderecos": [
+        "cigarro",
+        "fumaca"
+      ],
+      "origem": "assets/stick/svg/personagem_perfil-cigarro_frieza_v01.svg",
+      "traco_px": 15.2
+    }
+  ]
+}

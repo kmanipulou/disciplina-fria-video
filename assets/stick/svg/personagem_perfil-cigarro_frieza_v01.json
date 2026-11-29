@@ -1,0 +1,10 @@
+{
+  "base": [{"arquivo": "assets/stick/neutral.png", "pos": [42, 0], "escala": 0.9653}],
+  "tracos": [
+    {"pts": [[452,484],[343,509]], "largura": 8, "pontas": "nenhuma"},
+    {"pts": [[343,509],[347,531]], "largura": 8, "pontas": "nenhuma"},
+    {"pts": [[347,531],[457,506]], "largura": 8, "pontas": "nenhuma"},
+    {"pts": [[338,512],[300,486],[252,474],[218,436],[236,384],[204,332],[184,282],[206,224],[192,170]], "largura": 20, "curva": true, "pontas": "ambas"},
+    {"pts": [[250,470],[222,452],[196,410],[206,372]], "largura": 9, "curva": true, "pontas": "ambas"}
+  ]
+}

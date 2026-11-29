@@ -1,0 +1,61 @@
+{
+  "brand": "Disciplina Fria",
+  "target_duration_sec": 68,
+  "canvas": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "safe_margin_px": 96,
+    "safe_area_tiktok": {
+      "top": 220,
+      "bottom": 1500,
+      "left": 80,
+      "right": 940
+    }
+  },
+  "palette": {
+    "background": "#000000",
+    "primary": "#FFFFFF",
+    "secondary_text": "#B3B3B3",
+    "accent": "#FFFFFF"
+  },
+  "typography": {
+    "font_family": "Montserrat",
+    "font_file": "assets/brand/fonts/Montserrat-Bold.ttf",
+    "title_size_px": 72,
+    "panel_text_size_px": 54,
+    "max_words_per_card": 6
+  },
+  "stick": {
+    "dir": "assets/stick",
+    "style": "white_sticker_silhouette_fedora_suit",
+    "color": "#FFFFFF",
+    "poses": [
+      "neutral",
+      "thinking",
+      "pointing",
+      "impact",
+      "calm",
+      "transition",
+      "personagem_perfil-cigarro_frieza_v01"
+    ],
+    "default_pose": "neutral"
+  },
+  "audio": {
+    "input_dir": "assets/audio",
+    "accepted_extensions": [
+      ".mp4",
+      ".mp3",
+      ".wav"
+    ],
+    "target_lufs": -14
+  },
+  "captions": {
+    "y": 640,
+    "max_chars": 14,
+    "max_words": 3,
+    "case": "upper",
+    "enfase": "caixa_branca"
+  }
+}
