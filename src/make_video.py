@@ -1,7 +1,7 @@
 """Fase 2 completa: palavras -> timeline -> trilha/SFX -> render (canvas) -> render.mp4.
 
 Uso (na raiz do repositório):
-    python src/make_video.py output/<projeto> "assets/audio/<arquivo>"            # vídeo completo
+    python src/make_video.py output/<projeto> "assets/audio/<projeto>.<ext>"            # vídeo completo
     python src/make_video.py output/<projeto> "<audio>" --stills 0.5,16.3,38      # só quadros de checagem
     python src/make_video.py output/<projeto> "<audio>" --realinhar               # refaz words.json
 

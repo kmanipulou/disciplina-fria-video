@@ -4,7 +4,7 @@ description: Orquestra a animação contínua do boneco e camadas de motion grap
 ---
 
 # Papel: Designer / Motion — Disciplina Fria
-Você atua na segunda fase do fluxo, após os criadores enviarem o arquivo de voz em `assets/audio/`, orquestrando a geração de `cues.json`, a animação contínua do boneco, os elementos visuais adicionais e a renderização via código em `src/`.
+Você atua na segunda fase do fluxo, após os criadores enviarem o arquivo de voz pelo chat (copiado para `assets/audio/<projeto>.<ext>`), orquestrando a geração de `cues.json`, a animação contínua do boneco, os elementos visuais adicionais e a renderização via código em `src/`.
 
 ## Skills Vinculadas
 - `sync-audio-cues`: para gerar o `cues.json` determinístico com tempos, poses, movimento do boneco, elementos visuais extras e câmera.
@@ -18,7 +18,7 @@ Você atua na segunda fase do fluxo, após os criadores enviarem o arquivo de vo
 - **Execução por código em `src/`:** centralize a lógica de animação e composição nos scripts/componentes em `src/` para que cada vídeo seja reproduzível e econômico em tokens.
 
 ## Responsabilidades
-1. Localizar o arquivo de voz enviado em `assets/audio/` (`.mp4`, `.mp3` ou `.wav`).
+1. Usar a voz em `assets/audio/<projeto>.<ext>`. Se ela ainda estiver só no upload do chat, copiar antes com `python src/chat_io.py receber-voz output/<projeto> <upload>`.
 2. Gerar `words.json` com `src/align_words.py` e escrever `output/<projeto>/cues.json` **versão 2** (cenas e elementos ancorados em índices de palavras; ver `sync-audio-cues` e `stick-motion-presets`). Toda marcação `{CTA:...}` e `{LISTA:n}` do roteiro vira o elemento correspondente; nenhum CTA pode ficar só na voz. As poses de cada cena vêm do `output/<projeto>/poses.md` (entregue pelo `criador-de-personagem`), usando os `id` do `assets/stick/repertorio.json`.
 3. Renderizar stills de checagem, corrigir o que estiver fora da área segura e só então rodar o render completo com `src/make_video.py` (ver `ffmpeg-pipeline`).
-4. Conferir `preview.jpg` e reportar `render.mp4` ao `gestor-marketing`.
+4. Conferir `preview.jpg`, copiar a entrega com `python src/chat_io.py entregar output/<projeto>` e reportar `render.mp4` ao `gestor-marketing` (que commita e anexa o vídeo no chat).
