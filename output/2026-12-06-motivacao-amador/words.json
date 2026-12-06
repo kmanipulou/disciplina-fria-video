@@ -1,0 +1,1227 @@
+[
+{
+"w": "Motivação",
+"enf": false,
+"frase": 0,
+"s": 0.0,
+"e": 0.817
+},
+{
+"w": "é",
+"enf": false,
+"frase": 0,
+"s": 1.135,
+"e": 1.333
+},
+{
+"w": "para",
+"enf": false,
+"frase": 0,
+"s": 1.333,
+"e": 1.729
+},
+{
+"w": "AMADOR.",
+"enf": true,
+"frase": 0,
+"s": 1.729,
+"e": 2.322
+},
+{
+"w": "Você",
+"enf": false,
+"frase": 1,
+"s": 2.663,
+"e": 2.931
+},
+{
+"w": "só",
+"enf": false,
+"frase": 1,
+"s": 2.931,
+"e": 3.065
+},
+{
+"w": "treina",
+"enf": false,
+"frase": 1,
+"s": 3.065,
+"e": 3.333
+},
+{
+"w": "quando",
+"enf": false,
+"frase": 1,
+"s": 3.333,
+"e": 3.601
+},
+{
+"w": "está",
+"enf": false,
+"frase": 1,
+"s": 3.601,
+"e": 3.869
+},
+{
+"w": "animado.",
+"enf": false,
+"frase": 1,
+"s": 3.869,
+"e": 4.405
+},
+{
+"w": "Só",
+"enf": false,
+"frase": 2,
+"s": 4.882,
+"e": 5.029
+},
+{
+"w": "estuda",
+"enf": false,
+"frase": 2,
+"s": 5.029,
+"e": 5.468
+},
+{
+"w": "quando",
+"enf": false,
+"frase": 2,
+"s": 5.468,
+"e": 5.761
+},
+{
+"w": "bate",
+"enf": false,
+"frase": 2,
+"s": 5.761,
+"e": 6.055
+},
+{
+"w": "a",
+"enf": false,
+"frase": 2,
+"s": 6.055,
+"e": 6.201
+},
+{
+"w": "vontade.",
+"enf": false,
+"frase": 2,
+"s": 6.201,
+"e": 6.641
+},
+{
+"w": "E",
+"enf": false,
+"frase": 3,
+"s": 7.096,
+"e": 7.264
+},
+{
+"w": "para",
+"enf": false,
+"frase": 3,
+"s": 7.264,
+"e": 7.599
+},
+{
+"w": "no",
+"enf": false,
+"frase": 3,
+"s": 7.599,
+"e": 7.766
+},
+{
+"w": "terceiro",
+"enf": false,
+"frase": 3,
+"s": 7.766,
+"e": 8.269
+},
+{
+"w": "dia.",
+"enf": false,
+"frase": 3,
+"s": 8.269,
+"e": 8.436
+},
+{
+"w": "Pouca",
+"enf": false,
+"frase": 4,
+"s": 8.763,
+"e": 9.02
+},
+{
+"w": "gente",
+"enf": false,
+"frase": 4,
+"s": 9.02,
+"e": 9.276
+},
+{
+"w": "aguenta",
+"enf": false,
+"frase": 4,
+"s": 9.276,
+"e": 9.66
+},
+{
+"w": "ouvir",
+"enf": false,
+"frase": 4,
+"s": 9.66,
+"e": 9.917
+},
+{
+"w": "isso.",
+"enf": false,
+"frase": 4,
+"s": 9.917,
+"e": 10.173
+},
+{
+"w": "Quem",
+"enf": false,
+"frase": 5,
+"s": 10.525,
+"e": 10.681
+},
+{
+"w": "é",
+"enf": false,
+"frase": 5,
+"s": 10.681,
+"e": 10.837
+},
+{
+"w": "constante",
+"enf": false,
+"frase": 5,
+"s": 10.837,
+"e": 11.304
+},
+{
+"w": "não",
+"enf": false,
+"frase": 5,
+"s": 11.304,
+"e": 11.46
+},
+{
+"w": "espera",
+"enf": false,
+"frase": 5,
+"s": 11.46,
+"e": 11.928
+},
+{
+"w": "ter",
+"enf": false,
+"frase": 5,
+"s": 11.928,
+"e": 12.084
+},
+{
+"w": "vontade.",
+"enf": false,
+"frase": 5,
+"s": 12.084,
+"e": 12.552
+},
+{
+"w": "Comenta",
+"enf": false,
+"frase": 6,
+"s": 12.954,
+"e": 13.419
+},
+{
+"w": "PADRÃO",
+"enf": true,
+"frase": 6,
+"s": 13.419,
+"e": 13.729
+},
+{
+"w": "se",
+"enf": false,
+"frase": 6,
+"s": 13.729,
+"e": 13.884
+},
+{
+"w": "você",
+"enf": false,
+"frase": 6,
+"s": 13.884,
+"e": 14.522
+},
+{
+"w": "vive",
+"enf": false,
+"frase": 6,
+"s": 14.522,
+"e": 14.832
+},
+{
+"w": "esperando",
+"enf": false,
+"frase": 6,
+"s": 14.832,
+"e": 15.452
+},
+{
+"w": "a",
+"enf": false,
+"frase": 6,
+"s": 15.452,
+"e": 15.607
+},
+{
+"w": "vontade",
+"enf": false,
+"frase": 6,
+"s": 15.607,
+"e": 16.072
+},
+{
+"w": "voltar.",
+"enf": false,
+"frase": 6,
+"s": 16.072,
+"e": 16.381
+},
+{
+"w": "São",
+"enf": false,
+"frase": 7,
+"s": 16.771,
+"e": 16.998
+},
+{
+"w": "três",
+"enf": false,
+"frase": 7,
+"s": 16.998,
+"e": 17.225
+},
+{
+"w": "mecanismos.",
+"enf": false,
+"frase": 7,
+"s": 17.225,
+"e": 18.134
+},
+{
+"w": "Primeiro:",
+"enf": false,
+"frase": 8,
+"s": 18.558,
+"e": 19.019
+},
+{
+"w": "o",
+"enf": false,
+"frase": 9,
+"s": 19.363,
+"e": 19.532
+},
+{
+"w": "humor",
+"enf": false,
+"frase": 9,
+"s": 19.532,
+"e": 19.871
+},
+{
+"w": "como",
+"enf": false,
+"frase": 9,
+"s": 19.871,
+"e": 20.21
+},
+{
+"w": "chefe.",
+"enf": false,
+"frase": 9,
+"s": 20.21,
+"e": 20.549
+},
+{
+"w": "Você",
+"enf": false,
+"frase": 10,
+"s": 20.896,
+"e": 21.181
+},
+{
+"w": "acorda",
+"enf": false,
+"frase": 10,
+"s": 21.181,
+"e": 21.608
+},
+{
+"w": "e",
+"enf": false,
+"frase": 10,
+"s": 21.608,
+"e": 21.75
+},
+{
+"w": "pergunta",
+"enf": false,
+"frase": 10,
+"s": 21.75,
+"e": 22.177
+},
+{
+"w": "como",
+"enf": false,
+"frase": 10,
+"s": 22.177,
+"e": 22.462
+},
+{
+"w": "está",
+"enf": false,
+"frase": 10,
+"s": 22.462,
+"e": 22.747
+},
+{
+"w": "se",
+"enf": false,
+"frase": 10,
+"s": 22.747,
+"e": 22.889
+},
+{
+"w": "sentindo.",
+"enf": false,
+"frase": 10,
+"s": 22.889,
+"e": 23.317
+},
+{
+"w": "A",
+"enf": false,
+"frase": 11,
+"s": 23.74,
+"e": 23.924
+},
+{
+"w": "resposta",
+"enf": false,
+"frase": 11,
+"s": 23.924,
+"e": 24.474
+},
+{
+"w": "decide",
+"enf": false,
+"frase": 11,
+"s": 24.474,
+"e": 25.024
+},
+{
+"w": "o",
+"enf": false,
+"frase": 11,
+"s": 25.024,
+"e": 25.208
+},
+{
+"w": "seu",
+"enf": false,
+"frase": 11,
+"s": 25.208,
+"e": 25.391
+},
+{
+"w": "dia.",
+"enf": false,
+"frase": 11,
+"s": 25.391,
+"e": 25.575
+},
+{
+"w": "Quem",
+"enf": false,
+"frase": 12,
+"s": 25.95,
+"e": 26.103
+},
+{
+"w": "obedece",
+"enf": false,
+"frase": 12,
+"s": 26.103,
+"e": 26.716
+},
+{
+"w": "ao",
+"enf": false,
+"frase": 12,
+"s": 26.716,
+"e": 26.87
+},
+{
+"w": "humor",
+"enf": false,
+"frase": 12,
+"s": 26.87,
+"e": 27.176
+},
+{
+"w": "não",
+"enf": false,
+"frase": 12,
+"s": 27.176,
+"e": 27.33
+},
+{
+"w": "tem",
+"enf": false,
+"frase": 12,
+"s": 27.33,
+"e": 27.483
+},
+{
+"w": "agenda.",
+"enf": false,
+"frase": 12,
+"s": 27.483,
+"e": 27.943
+},
+{
+"w": "Segundo:",
+"enf": false,
+"frase": 13,
+"s": 28.367,
+"e": 28.971
+},
+{
+"w": "o",
+"enf": false,
+"frase": 14,
+"s": 29.276,
+"e": 29.451
+},
+{
+"w": "pico",
+"enf": false,
+"frase": 14,
+"s": 29.451,
+"e": 29.8
+},
+{
+"w": "emprestado.",
+"enf": false,
+"frase": 14,
+"s": 29.8,
+"e": 30.499
+},
+{
+"w": "Você",
+"enf": false,
+"frase": 15,
+"s": 30.886,
+"e": 31.154
+},
+{
+"w": "assiste",
+"enf": false,
+"frase": 15,
+"s": 31.154,
+"e": 31.556
+},
+{
+"w": "a",
+"enf": false,
+"frase": 15,
+"s": 31.556,
+"e": 31.69
+},
+{
+"w": "um",
+"enf": false,
+"frase": 15,
+"s": 31.69,
+"e": 31.824
+},
+{
+"w": "vídeo",
+"enf": false,
+"frase": 15,
+"s": 31.824,
+"e": 32.092
+},
+{
+"w": "e",
+"enf": false,
+"frase": 15,
+"s": 32.092,
+"e": 32.225
+},
+{
+"w": "sente",
+"enf": false,
+"frase": 15,
+"s": 32.225,
+"e": 32.493
+},
+{
+"w": "que",
+"enf": false,
+"frase": 15,
+"s": 32.493,
+"e": 32.627
+},
+{
+"w": "agora",
+"enf": false,
+"frase": 15,
+"s": 32.627,
+"e": 33.029
+},
+{
+"w": "vai.",
+"enf": false,
+"frase": 15,
+"s": 33.029,
+"e": 33.163
+},
+{
+"w": "É",
+"enf": false,
+"frase": 16,
+"s": 33.598,
+"e": 33.752
+},
+{
+"w": "a",
+"enf": false,
+"frase": 16,
+"s": 33.752,
+"e": 33.905
+},
+{
+"w": "dopamina",
+"enf": false,
+"frase": 16,
+"s": 33.905,
+"e": 34.52
+},
+{
+"w": "da",
+"enf": false,
+"frase": 16,
+"s": 34.52,
+"e": 34.673
+},
+{
+"w": "promessa,",
+"enf": false,
+"frase": 16,
+"s": 34.673,
+"e": 35.134
+},
+{
+"w": "não",
+"enf": false,
+"frase": 16,
+"s": 35.328,
+"e": 35.512
+},
+{
+"w": "da",
+"enf": false,
+"frase": 16,
+"s": 35.512,
+"e": 35.697
+},
+{
+"w": "ação.",
+"enf": false,
+"frase": 16,
+"s": 35.697,
+"e": 36.065
+},
+{
+"w": "Em",
+"enf": false,
+"frase": 17,
+"s": 36.463,
+"e": 36.624
+},
+{
+"w": "uma",
+"enf": false,
+"frase": 17,
+"s": 36.624,
+"e": 36.947
+},
+{
+"w": "hora,",
+"enf": false,
+"frase": 17,
+"s": 36.947,
+"e": 37.27
+},
+{
+"w": "acabou.",
+"enf": false,
+"frase": 17,
+"s": 37.27,
+"e": 37.755
+},
+{
+"w": "Manda",
+"enf": false,
+"frase": 18,
+"s": 38.128,
+"e": 38.418
+},
+{
+"w": "pra",
+"enf": false,
+"frase": 18,
+"s": 38.418,
+"e": 38.563
+},
+{
+"w": "quem",
+"enf": false,
+"frase": 18,
+"s": 38.563,
+"e": 38.708
+},
+{
+"w": "recomeça",
+"enf": false,
+"frase": 18,
+"s": 38.708,
+"e": 39.288
+},
+{
+"w": "a",
+"enf": false,
+"frase": 18,
+"s": 39.288,
+"e": 39.434
+},
+{
+"w": "vida",
+"enf": false,
+"frase": 18,
+"s": 39.434,
+"e": 39.724
+},
+{
+"w": "toda",
+"enf": false,
+"frase": 18,
+"s": 39.724,
+"e": 40.014
+},
+{
+"w": "segunda-feira.",
+"enf": false,
+"frase": 18,
+"s": 40.014,
+"e": 40.739
+},
+{
+"w": "Terceiro,",
+"enf": false,
+"frase": 19,
+"s": 41.088,
+"e": 41.626
+},
+{
+"w": "o",
+"enf": false,
+"frase": 19,
+"s": 41.95,
+"e": 42.123
+},
+{
+"w": "mais",
+"enf": false,
+"frase": 19,
+"s": 42.123,
+"e": 42.296
+},
+{
+"w": "pesado:",
+"enf": false,
+"frase": 19,
+"s": 42.296,
+"e": 42.816
+},
+{
+"w": "a",
+"enf": false,
+"frase": 20,
+"s": 43.218,
+"e": 43.371
+},
+{
+"w": "vontade",
+"enf": false,
+"frase": 20,
+"s": 43.371,
+"e": 43.831
+},
+{
+"w": "como",
+"enf": false,
+"frase": 20,
+"s": 43.831,
+"e": 44.138
+},
+{
+"w": "álibi.",
+"enf": false,
+"frase": 20,
+"s": 44.138,
+"e": 44.598
+},
+{
+"w": "Esperar",
+"enf": false,
+"frase": 21,
+"s": 44.956,
+"e": 45.425
+},
+{
+"w": "ter",
+"enf": false,
+"frase": 21,
+"s": 45.425,
+"e": 45.581
+},
+{
+"w": "vontade",
+"enf": false,
+"frase": 21,
+"s": 45.581,
+"e": 46.049
+},
+{
+"w": "parece",
+"enf": false,
+"frase": 21,
+"s": 46.049,
+"e": 46.518
+},
+{
+"w": "honestidade.",
+"enf": false,
+"frase": 21,
+"s": 46.518,
+"e": 47.298
+},
+{
+"w": "Na",
+"enf": false,
+"frase": 22,
+"s": 47.683,
+"e": 47.848
+},
+{
+"w": "verdade,",
+"enf": false,
+"frase": 22,
+"s": 47.848,
+"e": 48.346
+},
+{
+"w": "é",
+"enf": false,
+"frase": 22,
+"s": 48.723,
+"e": 48.857
+},
+{
+"w": "uma",
+"enf": false,
+"frase": 22,
+"s": 48.857,
+"e": 49.126
+},
+{
+"w": "licença",
+"enf": false,
+"frase": 22,
+"s": 49.126,
+"e": 49.529
+},
+{
+"w": "para",
+"enf": false,
+"frase": 22,
+"s": 49.529,
+"e": 49.798
+},
+{
+"w": "não",
+"enf": false,
+"frase": 22,
+"s": 49.798,
+"e": 49.932
+},
+{
+"w": "fazer.",
+"enf": false,
+"frase": 22,
+"s": 49.932,
+"e": 50.201
+},
+{
+"w": "Enquanto",
+"enf": false,
+"frase": 23,
+"s": 50.565,
+"e": 51.032
+},
+{
+"w": "a",
+"enf": false,
+"frase": 23,
+"s": 51.032,
+"e": 51.187
+},
+{
+"w": "vontade",
+"enf": false,
+"frase": 23,
+"s": 51.187,
+"e": 51.654
+},
+{
+"w": "não",
+"enf": false,
+"frase": 23,
+"s": 51.654,
+"e": 51.81
+},
+{
+"w": "vem,",
+"enf": false,
+"frase": 23,
+"s": 51.81,
+"e": 51.965
+},
+{
+"w": "a",
+"enf": false,
+"frase": 23,
+"s": 52.331,
+"e": 52.512
+},
+{
+"w": "culpa",
+"enf": false,
+"frase": 23,
+"s": 52.512,
+"e": 52.874
+},
+{
+"w": "nunca",
+"enf": false,
+"frase": 23,
+"s": 52.874,
+"e": 53.236
+},
+{
+"w": "é",
+"enf": false,
+"frase": 23,
+"s": 53.236,
+"e": 53.417
+},
+{
+"w": "sua.",
+"enf": false,
+"frase": 23,
+"s": 53.417,
+"e": 53.597
+},
+{
+"w": "É",
+"enf": false,
+"frase": 24,
+"s": 54.013,
+"e": 54.183
+},
+{
+"w": "dela.",
+"enf": false,
+"frase": 24,
+"s": 54.183,
+"e": 54.522
+},
+{
+"w": "Agora",
+"enf": false,
+"frase": 25,
+"s": 54.866,
+"e": 55.296
+},
+{
+"w": "presta",
+"enf": false,
+"frase": 25,
+"s": 55.296,
+"e": 55.582
+},
+{
+"w": "atenção.",
+"enf": false,
+"frase": 25,
+"s": 55.582,
+"e": 56.011
+},
+{
+"w": "Quem",
+"enf": false,
+"frase": 26,
+"s": 56.465,
+"e": 56.626
+},
+{
+"w": "é",
+"enf": false,
+"frase": 26,
+"s": 56.626,
+"e": 56.788
+},
+{
+"w": "constante",
+"enf": false,
+"frase": 26,
+"s": 56.788,
+"e": 57.273
+},
+{
+"w": "não",
+"enf": false,
+"frase": 26,
+"s": 57.273,
+"e": 57.435
+},
+{
+"w": "pergunta",
+"enf": false,
+"frase": 26,
+"s": 57.435,
+"e": 57.92
+},
+{
+"w": "se",
+"enf": false,
+"frase": 26,
+"s": 57.92,
+"e": 58.082
+},
+{
+"w": "está",
+"enf": false,
+"frase": 26,
+"s": 58.082,
+"e": 58.405
+},
+{
+"w": "a",
+"enf": false,
+"frase": 26,
+"s": 58.405,
+"e": 58.567
+},
+{
+"w": "fim.",
+"enf": false,
+"frase": 26,
+"s": 58.567,
+"e": 58.729
+},
+{
+"w": "Tem",
+"enf": false,
+"frase": 27,
+"s": 59.215,
+"e": 59.42
+},
+{
+"w": "um",
+"enf": false,
+"frase": 27,
+"s": 59.42,
+"e": 59.624
+},
+{
+"w": "PADRÃO.",
+"enf": true,
+"frase": 27,
+"s": 59.624,
+"e": 60.032
+},
+{
+"w": "E",
+"enf": false,
+"frase": 28,
+"s": 60.468,
+"e": 60.658
+},
+{
+"w": "segue.",
+"enf": false,
+"frase": 28,
+"s": 60.658,
+"e": 61.038
+},
+{
+"w": "Comenta",
+"enf": false,
+"frase": 29,
+"s": 61.41,
+"e": 61.855
+},
+{
+"w": "MÍNIMO",
+"enf": true,
+"frase": 29,
+"s": 61.855,
+"e": 62.3
+},
+{
+"w": "que",
+"enf": false,
+"frase": 29,
+"s": 62.576,
+"e": 62.757
+},
+{
+"w": "eu",
+"enf": false,
+"frase": 29,
+"s": 62.757,
+"e": 62.938
+},
+{
+"w": "mostro",
+"enf": false,
+"frase": 29,
+"s": 62.938,
+"e": 63.3
+},
+{
+"w": "como",
+"enf": false,
+"frase": 29,
+"s": 63.3,
+"e": 63.662
+},
+{
+"w": "montar",
+"enf": false,
+"frase": 29,
+"s": 63.662,
+"e": 64.024
+},
+{
+"w": "um",
+"enf": false,
+"frase": 29,
+"s": 64.024,
+"e": 64.205
+},
+{
+"w": "padrão",
+"enf": false,
+"frase": 29,
+"s": 64.205,
+"e": 64.566
+},
+{
+"w": "que",
+"enf": false,
+"frase": 29,
+"s": 64.566,
+"e": 64.747
+},
+{
+"w": "roda",
+"enf": false,
+"frase": 29,
+"s": 64.747,
+"e": 65.109
+},
+{
+"w": "sem",
+"enf": false,
+"frase": 29,
+"s": 65.109,
+"e": 65.29
+},
+{
+"w": "vontade",
+"enf": false,
+"frase": 29,
+"s": 65.29,
+"e": 65.833
+},
+{
+"w": "na",
+"enf": false,
+"frase": 29,
+"s": 65.833,
+"e": 66.014
+},
+{
+"w": "parte",
+"enf": false,
+"frase": 29,
+"s": 66.014,
+"e": 66.376
+},
+{
+"w": "dois.",
+"enf": false,
+"frase": 29,
+"s": 66.376,
+"e": 66.557
+},
+{
+"w": "Motivação",
+"enf": false,
+"frase": 30,
+"s": 67.074,
+"e": 67.896
+},
+{
+"w": "é",
+"enf": false,
+"frase": 30,
+"s": 68.256,
+"e": 68.461
+},
+{
+"w": "para",
+"enf": false,
+"frase": 30,
+"s": 68.461,
+"e": 68.871
+},
+{
+"w": "AMADOR.",
+"enf": true,
+"frase": 30,
+"s": 68.871,
+"e": 69.486
+}
+]

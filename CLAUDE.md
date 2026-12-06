@@ -10,9 +10,9 @@
 - `agents/`: personas e responsabilidades (`gestor-marketing.md`, `psicanalista.md`, `copywriter.md`, `criador-de-personagem.md`, `designer-motion.md`).
 - `.claude/skills/`: instruções especializadas carregadas por etapa (`psicanalise-disciplina`, `roteiro-retencao`, `criacao-personagem`, `sync-audio-cues`, `stick-motion-presets`, `ffmpeg-pipeline`).
 - `assets/brand/style.json`, `assets/brand/guia-de-estilo.md` e `assets/brand/fonts/`: identidade visual, guia do personagem, proporção de tela, tipografia (`Montserrat-Bold.ttf`) e regras de áudio/motion.
-- `assets/stick/`: poses PNG + `repertorio.json`; `svg/` (fontes `.json`/`.svg` das poses novas), `sticker/` (versão com contorno), `qa/` (folhas de checagem), `animados/` (GIF/WebM com transparência).
+- `assets/stick/`: poses PNG + `repertorio.json`; `fontes/` (lotes de stickers dos criadores), `svg/` (fontes `.json`/`.svg` das poses novas), `sticker/` (versão com contorno), `qa/` (folhas de checagem), `animados/` (GIF/WebM com transparência).
 - `assets/audio/`: vozes de cada vídeo, nomeadas `<projeto>.<ext>` (aceita `.mp4`, `.mp3` ou `.wav`). Os criadores mandam a voz pelo chat; o Claude copia para cá com `src/chat_io.py`.
-- `src/`: `make_video.py` (Fase 2 inteira), `chat_io.py` (recebe a voz do chat e entrega o vídeo no chat), `align_words.py` (tempo de cada palavra), `sfx.py` (trilha + SFX em código), `engine/` (motor canvas: boneco, motion graphics, legendas, transições; render via Edge/Chrome no Windows ou Chromium na nuvem), `personagem/` (`tracos.py` desenha poses em SVG, `exportar.py` gera PNG/sticker/QA/animações). `legacy/` = scripts antigos.
+- `src/`: `make_video.py` (Fase 2 inteira), `chat_io.py` (recebe a voz do chat e entrega o vídeo no chat), `align_words.py` (tempo de cada palavra), `sfx.py` (trilha + SFX em código), `engine/` (motor canvas: boneco, motion graphics, legendas, transições; render via Edge/Chrome no Windows ou Chromium na nuvem), `personagem/` (`tracos.py` desenha poses em SVG, `exportar.py` gera PNG/sticker/QA/animações, `importar_lote.py` importa stickers prontos). `legacy/` = scripts antigos.
 - `output/YYYY-MM-DD-slug-tema/`: artefatos de cada vídeo (`status.md`, `nucleo-psicologico.md`, `roteiro.md`, `publicacao.md`, `poses.md`, `words.json`, `cues.json` v2, `render.mp4`, `preview.jpg`, `metricas.md`).
 
 ## Operação pelo Chat (padrão)

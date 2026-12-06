@@ -155,6 +155,9 @@ def register(nome: str, a: argparse.Namespace, stats: dict):
     item = {"id": nome, "arquivo": f"{nome}.png", "descricao": a.descricao or "", "emocao": a.emocao or "",
             "aderecos": [x for x in (a.aderecos or "").split(",") if x], "origem": a.entrada,
             "traco_px": round(stats["traco_mediana_px"], 1)}
+    for k in ("enquadramento", "familia"):
+        if getattr(a, k, None):
+            item[k] = getattr(a, k)
     if a.fumaca:
         item["fumaca"] = [float(v) for v in a.fumaca.split(",")]
     rep["poses"].append(item)
@@ -168,7 +171,12 @@ def main():
     ap.add_argument("--espelhar", action="store_true"); ap.add_argument("--recorte")
     ap.add_argument("--animar"); ap.add_argument("--dur", type=float, default=1.0)
     ap.add_argument("--registrar", action="store_true")
+    ap.add_argument("--nivel-preto", type=float, default=16, help="luminância que vira transparente (limpa ruído de JPG)")
+    ap.add_argument("--apagar", action="append", default=[], help="x,y,w,h em px do quadro 1254 a zerar (artefatos)")
+    ap.add_argument("--fade-lados", type=float, default=0, help="%% da largura com fade nas laterais (grade/cenário cortado)")
+    ap.add_argument("--engrossar", type=int, default=0, help="px de dilatação do traço (arte de linha fina)")
     ap.add_argument("--descricao"); ap.add_argument("--emocao"); ap.add_argument("--aderecos"); ap.add_argument("--fumaca")
+    ap.add_argument("--enquadramento"); ap.add_argument("--familia")
     a = ap.parse_args()
     if not NOME_RE.match(a.nome):
         sys.exit("nome fora do padrão personagem_<pose>_<emocao>_vNN (minúsculas, hífen entre palavras)")
@@ -177,6 +185,17 @@ def main():
         tmp = Path(td)
         subprocess.run(TOOL + ["alfa", str(src), str(tmp / "alfa.png"), str(SIDE)], check=True, cwd=ROOT)
         alpha = read_rgba(tmp / "alfa.png")[..., 3].astype(np.float32)
+        k = a.nivel_preto
+        alpha = np.clip((alpha - k) * 255 / (255 - k), 0, 255)
+        for r in a.apagar:
+            x, y, w, h = [int(v) for v in r.split(",")]
+            alpha[y:y + h, x:x + w] = 0
+        if a.fade_lados:
+            ys, xs = np.where(alpha > 8); x0, x1 = xs.min(), xs.max(); f = (x1 - x0) * a.fade_lados / 100
+            col = np.clip(np.minimum(np.arange(SIDE) - x0, x1 - np.arange(SIDE)) / f, 0, 1)
+            alpha *= (col * col * (3 - 2 * col))[None, :]
+        if a.engrossar:
+            alpha = nd.grey_dilation(alpha, footprint=disk(a.engrossar))
         if a.recorte:
             x, y, w, h = [int(v) for v in a.recorte.split(",")]
             alpha = alpha[y:y + h, x:x + w]

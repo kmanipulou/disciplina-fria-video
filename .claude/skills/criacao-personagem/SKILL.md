@@ -48,6 +48,14 @@ O comando gera:
 
 Com `--registrar`, a pose entra em `style.json` (o motor passa a aceitá-la no `cues.json`) e no `repertorio.json`. Se a pose nova fuma, adicione `--fumaca x,y` (ponta do cigarro, fração da imagem final) para a fumaça animada do motor.
 
+### Lote de stickers prontos (enviados pelos criadores)
+Quando chegarem imagens prontas (PNG/JPG branco sobre preto, qualquer nome) em `assets/stick/`:
+1. Monte uma folha de contato e confira: só preto e branco, rosto na sombra, artefatos (manchas, cenário cortado na borda).
+2. Escreva `assets/stick/fontes/lote-AAAA-MM-DD.json` (modelo: `lote-2026-12-04.json`) com `fonte`, `nome`, `familia` (`busto` = traço grosso; `plano-medio` = linha fina de meio corpo), `enquadramento`, `descricao`, `emocao`, `aderecos` e, se preciso, `fade_lados` (grade ou cenário que toca as laterais), `apagar` (`"x,y,w,h"` no quadro 1254) ou uma fonte limpa em `fontes/`.
+3. Rode `python src/personagem/importar_lote.py assets/stick/fontes/lote-AAAA-MM-DD.json [--so nome1,nome2]`. O comando exporta, gera sticker/QA e registra cada pose. O `exportar.py` já zera o ruído de JPG (`--nivel-preto 16`).
+4. Na família `plano-medio`, o `REVISAR` de traço, branco e ocupação é esperado (arte de linha fina). Não engrosse (`--engrossar` borra mãos e adereços). Só confira a folha `qa/`.
+5. Atualize a tabela de poses da skill `stick-motion-presets` com o "use para" de cada pose. Os arquivos-fonte originais ficam onde estão.
+
 ## 5. Checklist de qualidade (antes de entregar)
 - [ ] Saída do `exportar.py` toda `OK`; se aparecer `REVISAR`, ajuste a `largura` no JSON e exporte de novo
 - [ ] Na folha `qa/`: rosto sem detalhes, chapéu reconhecível e gesto legível a 200 px, só preto e branco
