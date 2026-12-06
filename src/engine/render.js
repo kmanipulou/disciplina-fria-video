@@ -18,9 +18,14 @@ function serve() {
   });
 }
 async function launch() {
-  for (const channel of ['msedge', 'chrome']) { try { return await chromium.launch({ channel }); } catch (e) { /* tenta o próximo */ } }
+  // ordem: CHROME (caminho explícito) -> Edge/Chrome do sistema (Windows) -> Chromium da nuvem
   if (process.env.CHROME) return chromium.launch({ executablePath: process.env.CHROME });
-  throw new Error('nenhum Edge/Chrome encontrado (defina CHROME com o caminho do executável)');
+  for (const channel of ['msedge', 'chrome']) { try { return await chromium.launch({ channel }); } catch (e) { /* tenta o próximo */ } }
+  for (const exe of ['/opt/pw-browsers/chromium', '/usr/bin/chromium', '/usr/bin/chromium-browser']) {
+    if (fs.existsSync(exe)) return chromium.launch({ executablePath: exe, args: ['--no-sandbox'] });
+  }
+  try { return await chromium.launch(); } catch (e) { /* sem navegador do Playwright */ }
+  throw new Error('nenhum navegador encontrado (defina CHROME com o caminho do Edge/Chrome/Chromium)');
 }
 async function openPage(browser, port, tl) {
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });

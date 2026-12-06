@@ -72,4 +72,9 @@ Qualquer pose nova precisa parecer desenhada pela mesma mão. Na dúvida, compar
 | `impact.png` | perfil, fumando | frieza, alívio | cigarro + fumaça | **nome enganoso** (não é impacto) |
 | `transition.png` | 3/4, fumando | pausa, reflexão | cigarro + fumaça | quase igual a `impact` |
 
+**Lote 2026-12-04 (19 stickers dos criadores, catálogo completo em `repertorio.json` e na skill `stick-motion-presets`):**
+- **Família busto:** cartas, espelho, chave, corvo, tocando o chapéu e revólver. Traço de 13-14 px, dentro do guia.
+- **Família plano médio:** meio corpo em linha fina (4-7 px), com cenário (grade, bengala) e adereços simbólicos (ampulheta, máscara, rei do xadrez, labirinto, fios, luva, pantera). Funciona como plano aberto e fica **fora** da regra de traço 14-17 px, que continua valendo para poses desenhadas pelo `criador-de-personagem`. A pantera é um adereço de sombra (preta, olhos e pelos em linha fina), nunca um segundo personagem.
+- `Shadow Companion.jpg` tinha uma mancha branca no canto; a versão usada está limpa em `fontes/shadow-companion_limpo.png`.
+
 Há duas famílias de traço: **fina** (calm e pointing, 12 px, mais cabelo e detalhe nas mãos) e **média** (as demais, 16-17 px). Poses novas devem seguir a **média** (14-17 px). Sugestão de padronização: `personagem_<pose>_<emocao>_vNN` (ex.: `personagem_maos-levantadas_defensivo_v01`), mantendo os nomes atuais como apelidos até que o motor seja atualizado.

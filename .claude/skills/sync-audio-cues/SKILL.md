@@ -6,8 +6,8 @@ description: Gera words.json (tempo de cada palavra) e o cues.json versão 2 do 
 # Sincronia palavra a palavra (cues.json v2)
 
 ## 1. Tempos das palavras
-`python src/align_words.py output/<projeto> "assets/audio/<arquivo>"` grava `output/<projeto>/words.json`
-(faster-whisper `small`, português, local). Confira a linha `casadas N/M`: abaixo de ~95%, revise o roteiro x áudio.
+`python src/align_words.py output/<projeto> "assets/audio/<projeto>.<ext>"` grava `output/<projeto>/words.json`
+(faster-whisper `small`, português, local; na nuvem o modelo é baixado do Hugging Face na primeira vez, por isso use o ambiente `disciplina-fria-video`). Confira a linha `casadas N/M`: abaixo de ~95%, revise o roteiro x áudio.
 Liste os índices para escrever os cues:
 `python -c "import json;[print(i,w['w']) for i,w in enumerate(json.load(open('output/<projeto>/words.json',encoding='utf-8')))]"`
 

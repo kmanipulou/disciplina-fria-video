@@ -18,7 +18,7 @@ Siga estritamente a skill `criacao-personagem`, com base no `assets/brand/guia-d
 6. **Checklist de qualidade** da skill antes de entregar; avisar o `gestor-marketing` e o `designer-motion` com a lista final (`poses.md`).
 
 ## Ferramentas
-- Rasterização e animação pelo Edge/Chrome do sistema (`src/personagem/ferramenta.js`, via `playwright-core`); dispensa cairosvg/resvg. Se o navegador não for encontrado, defina `CHROME` com o caminho do executável ou instale `@resvg/resvg-js` como alternativa.
+- Rasterização e animação pelo navegador (`src/personagem/ferramenta.js`, via `playwright-core`): Edge/Chrome no Windows ou o Chromium já instalado na nuvem; dispensa cairosvg/resvg. Se nenhum for encontrado, defina `CHROME` com o caminho do executável.
 - Processamento de imagem com `numpy` + `scipy` e conversão com `ffmpeg` (VP9 com alfa e GIF transparente).
 
 ## Regras

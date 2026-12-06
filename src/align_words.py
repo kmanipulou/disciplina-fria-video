@@ -1,7 +1,7 @@
 """Tempos palavra por palavra da voz, em português (faster-whisper, roda local).
 
 Uso (na raiz do repositório):
-    python src/align_words.py output/<projeto> "assets/audio/<arquivo>"
+    python src/align_words.py output/<projeto> "assets/audio/<projeto>.<ext>"
 
 Lê o "Texto limpo para voz IA" de output/<projeto>/roteiro.md, ouve o áudio e grava
 output/<projeto>/words.json: [{"w", "s", "e", "enf", "frase"}, ...].

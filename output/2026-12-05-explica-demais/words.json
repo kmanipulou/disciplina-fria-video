@@ -1,0 +1,1185 @@
+[
+{
+"w": "Quem",
+"enf": false,
+"frase": 0,
+"s": 0.0,
+"e": 0.211
+},
+{
+"w": "explica",
+"enf": false,
+"frase": 0,
+"s": 0.211,
+"e": 0.844
+},
+{
+"w": "demais",
+"enf": false,
+"frase": 0,
+"s": 0.844,
+"e": 1.266
+},
+{
+"w": "está",
+"enf": false,
+"frase": 0,
+"s": 1.729,
+"e": 2.042
+},
+{
+"w": "pedindo",
+"enf": false,
+"frase": 0,
+"s": 2.042,
+"e": 2.51
+},
+{
+"w": "PERMISSÃO.",
+"enf": true,
+"frase": 0,
+"s": 2.51,
+"e": 2.979
+},
+{
+"w": "Você",
+"enf": false,
+"frase": 1,
+"s": 3.45,
+"e": 3.782
+},
+{
+"w": "recusa",
+"enf": false,
+"frase": 1,
+"s": 3.782,
+"e": 4.279
+},
+{
+"w": "um",
+"enf": false,
+"frase": 1,
+"s": 4.279,
+"e": 4.444
+},
+{
+"w": "convite",
+"enf": false,
+"frase": 1,
+"s": 4.444,
+"e": 5.222
+},
+{
+"w": "e",
+"enf": false,
+"frase": 1,
+"s": 5.222,
+"e": 5.388
+},
+{
+"w": "manda",
+"enf": false,
+"frase": 1,
+"s": 5.388,
+"e": 5.719
+},
+{
+"w": "três",
+"enf": false,
+"frase": 1,
+"s": 5.719,
+"e": 5.885
+},
+{
+"w": "parágrafos.",
+"enf": false,
+"frase": 1,
+"s": 5.885,
+"e": 6.548
+},
+{
+"w": "Muda",
+"enf": false,
+"frase": 2,
+"s": 7.051,
+"e": 7.346
+},
+{
+"w": "de",
+"enf": false,
+"frase": 2,
+"s": 7.346,
+"e": 7.493
+},
+{
+"w": "emprego",
+"enf": false,
+"frase": 2,
+"s": 7.493,
+"e": 7.935
+},
+{
+"w": "e",
+"enf": false,
+"frase": 2,
+"s": 7.935,
+"e": 8.083
+},
+{
+"w": "passa",
+"enf": false,
+"frase": 2,
+"s": 8.083,
+"e": 8.378
+},
+{
+"w": "a",
+"enf": false,
+"frase": 2,
+"s": 8.378,
+"e": 8.525
+},
+{
+"w": "semana",
+"enf": false,
+"frase": 2,
+"s": 8.525,
+"e": 8.968
+},
+{
+"w": "se",
+"enf": false,
+"frase": 2,
+"s": 8.968,
+"e": 9.115
+},
+{
+"w": "justificando.",
+"enf": false,
+"frase": 2,
+"s": 9.115,
+"e": 9.852
+},
+{
+"w": "Pouca",
+"enf": false,
+"frase": 3,
+"s": 10.323,
+"e": 10.629
+},
+{
+"w": "gente",
+"enf": false,
+"frase": 3,
+"s": 10.629,
+"e": 10.935
+},
+{
+"w": "percebe.",
+"enf": false,
+"frase": 3,
+"s": 10.935,
+"e": 11.394
+},
+{
+"w": "Cada",
+"enf": false,
+"frase": 4,
+"s": 12.015,
+"e": 12.307
+},
+{
+"w": "motivo",
+"enf": false,
+"frase": 4,
+"s": 12.307,
+"e": 12.744
+},
+{
+"w": "entrega",
+"enf": false,
+"frase": 4,
+"s": 12.744,
+"e": 13.182
+},
+{
+"w": "um",
+"enf": false,
+"frase": 4,
+"s": 13.182,
+"e": 13.327
+},
+{
+"w": "pedaço",
+"enf": false,
+"frase": 4,
+"s": 13.327,
+"e": 13.765
+},
+{
+"w": "do",
+"enf": false,
+"frase": 4,
+"s": 13.765,
+"e": 13.911
+},
+{
+"w": "controle.",
+"enf": false,
+"frase": 4,
+"s": 13.911,
+"e": 14.348
+},
+{
+"w": "Comenta",
+"enf": false,
+"frase": 5,
+"s": 14.843,
+"e": 15.367
+},
+{
+"w": "PERMISSÃO",
+"enf": true,
+"frase": 5,
+"s": 15.367,
+"e": 15.892
+},
+{
+"w": "se",
+"enf": false,
+"frase": 5,
+"s": 15.892,
+"e": 16.258
+},
+{
+"w": "você",
+"enf": false,
+"frase": 5,
+"s": 16.258,
+"e": 16.608
+},
+{
+"w": "faz",
+"enf": false,
+"frase": 5,
+"s": 16.608,
+"e": 16.782
+},
+{
+"w": "isso.",
+"enf": false,
+"frase": 5,
+"s": 16.782,
+"e": 17.132
+},
+{
+"w": "São",
+"enf": false,
+"frase": 6,
+"s": 17.614,
+"e": 17.837
+},
+{
+"w": "três",
+"enf": false,
+"frase": 6,
+"s": 17.837,
+"e": 18.06
+},
+{
+"w": "mecanismos.",
+"enf": false,
+"frase": 6,
+"s": 18.06,
+"e": 18.953
+},
+{
+"w": "Primeiro:",
+"enf": false,
+"frase": 7,
+"s": 19.456,
+"e": 19.918
+},
+{
+"w": "o",
+"enf": false,
+"frase": 7,
+"s": 20.258,
+"e": 20.404
+},
+{
+"w": "tribunal",
+"enf": false,
+"frase": 7,
+"s": 20.404,
+"e": 20.845
+},
+{
+"w": "imaginário.",
+"enf": false,
+"frase": 7,
+"s": 20.845,
+"e": 21.578
+},
+{
+"w": "Ninguém",
+"enf": false,
+"frase": 8,
+"s": 22.061,
+"e": 22.354
+},
+{
+"w": "te",
+"enf": false,
+"frase": 8,
+"s": 22.354,
+"e": 22.501
+},
+{
+"w": "acusou",
+"enf": false,
+"frase": 8,
+"s": 22.501,
+"e": 22.94
+},
+{
+"w": "de",
+"enf": false,
+"frase": 8,
+"s": 22.94,
+"e": 23.087
+},
+{
+"w": "nada.",
+"enf": false,
+"frase": 8,
+"s": 23.087,
+"e": 23.38
+},
+{
+"w": "Mesmo",
+"enf": false,
+"frase": 9,
+"s": 23.838,
+"e": 24.152
+},
+{
+"w": "assim,",
+"enf": false,
+"frase": 9,
+"s": 24.152,
+"e": 24.466
+},
+{
+"w": "você",
+"enf": false,
+"frase": 9,
+"s": 24.754,
+"e": 25.016
+},
+{
+"w": "apresenta",
+"enf": false,
+"frase": 9,
+"s": 25.016,
+"e": 25.541
+},
+{
+"w": "a",
+"enf": false,
+"frase": 9,
+"s": 25.541,
+"e": 25.672
+},
+{
+"w": "defesa.",
+"enf": false,
+"frase": 9,
+"s": 25.672,
+"e": 26.066
+},
+{
+"w": "Sua",
+"enf": false,
+"frase": 10,
+"s": 26.576,
+"e": 26.728
+},
+{
+"w": "escolha",
+"enf": false,
+"frase": 10,
+"s": 26.728,
+"e": 27.185
+},
+{
+"w": "vira",
+"enf": false,
+"frase": 10,
+"s": 27.185,
+"e": 27.49
+},
+{
+"w": "ré.",
+"enf": false,
+"frase": 10,
+"s": 27.49,
+"e": 27.643
+},
+{
+"w": "Sem",
+"enf": false,
+"frase": 11,
+"s": 28.191,
+"e": 28.361
+},
+{
+"w": "julgamento",
+"enf": false,
+"frase": 11,
+"s": 28.361,
+"e": 29.04
+},
+{
+"w": "marcado.",
+"enf": false,
+"frase": 11,
+"s": 29.04,
+"e": 29.549
+},
+{
+"w": "Segundo:",
+"enf": false,
+"frase": 12,
+"s": 30.047,
+"e": 30.62
+},
+{
+"w": "a",
+"enf": false,
+"frase": 12,
+"s": 30.97,
+"e": 31.133
+},
+{
+"w": "porta",
+"enf": false,
+"frase": 12,
+"s": 31.133,
+"e": 31.46
+},
+{
+"w": "aberta.",
+"enf": false,
+"frase": 12,
+"s": 31.46,
+"e": 31.95
+},
+{
+"w": "Cada",
+"enf": false,
+"frase": 13,
+"s": 32.572,
+"e": 32.862
+},
+{
+"w": "motivo",
+"enf": false,
+"frase": 13,
+"s": 32.862,
+"e": 33.296
+},
+{
+"w": "que",
+"enf": false,
+"frase": 13,
+"s": 33.296,
+"e": 33.44
+},
+{
+"w": "você",
+"enf": false,
+"frase": 13,
+"s": 33.44,
+"e": 33.73
+},
+{
+"w": "dá",
+"enf": false,
+"frase": 13,
+"s": 33.73,
+"e": 33.874
+},
+{
+"w": "vira",
+"enf": false,
+"frase": 13,
+"s": 33.874,
+"e": 34.164
+},
+{
+"w": "argumento",
+"enf": false,
+"frase": 13,
+"s": 34.164,
+"e": 34.742
+},
+{
+"w": "para",
+"enf": false,
+"frase": 13,
+"s": 34.742,
+"e": 35.032
+},
+{
+"w": "rebater.",
+"enf": false,
+"frase": 13,
+"s": 35.032,
+"e": 35.465
+},
+{
+"w": "Você",
+"enf": false,
+"frase": 14,
+"s": 36.103,
+"e": 36.489
+},
+{
+"w": "diz",
+"enf": false,
+"frase": 14,
+"s": 36.489,
+"e": 36.682
+},
+{
+"w": "não,",
+"enf": false,
+"frase": 14,
+"s": 36.682,
+"e": 36.875
+},
+{
+"w": "explica,",
+"enf": false,
+"frase": 14,
+"s": 37.036,
+"e": 37.637
+},
+{
+"w": "e",
+"enf": false,
+"frase": 14,
+"s": 38.033,
+"e": 38.19
+},
+{
+"w": "o",
+"enf": false,
+"frase": 14,
+"s": 38.19,
+"e": 38.347
+},
+{
+"w": "outro",
+"enf": false,
+"frase": 14,
+"s": 38.347,
+"e": 38.661
+},
+{
+"w": "negocia.",
+"enf": false,
+"frase": 14,
+"s": 38.661,
+"e": 39.132
+},
+{
+"w": "Explicação",
+"enf": false,
+"frase": 15,
+"s": 39.613,
+"e": 40.374
+},
+{
+"w": "longa",
+"enf": false,
+"frase": 15,
+"s": 40.374,
+"e": 40.755
+},
+{
+"w": "é",
+"enf": false,
+"frase": 15,
+"s": 40.755,
+"e": 40.945
+},
+{
+"w": "convite.",
+"enf": false,
+"frase": 15,
+"s": 40.945,
+"e": 41.516
+},
+{
+"w": "Manda",
+"enf": false,
+"frase": 16,
+"s": 42.045,
+"e": 42.396
+},
+{
+"w": "pra",
+"enf": false,
+"frase": 16,
+"s": 42.396,
+"e": 42.572
+},
+{
+"w": "quem",
+"enf": false,
+"frase": 16,
+"s": 42.572,
+"e": 42.748
+},
+{
+"w": "não",
+"enf": false,
+"frase": 16,
+"s": 42.748,
+"e": 42.924
+},
+{
+"w": "consegue",
+"enf": false,
+"frase": 16,
+"s": 42.924,
+"e": 43.451
+},
+{
+"w": "dizer",
+"enf": false,
+"frase": 16,
+"s": 43.451,
+"e": 43.802
+},
+{
+"w": "não",
+"enf": false,
+"frase": 16,
+"s": 43.802,
+"e": 43.978
+},
+{
+"w": "sem",
+"enf": false,
+"frase": 16,
+"s": 43.978,
+"e": 44.154
+},
+{
+"w": "um",
+"enf": false,
+"frase": 16,
+"s": 44.154,
+"e": 44.33
+},
+{
+"w": "textão.",
+"enf": false,
+"frase": 16,
+"s": 44.33,
+"e": 44.681
+},
+{
+"w": "Terceiro,",
+"enf": false,
+"frase": 17,
+"s": 45.232,
+"e": 45.785
+},
+{
+"w": "o",
+"enf": false,
+"frase": 17,
+"s": 46.143,
+"e": 46.313
+},
+{
+"w": "mais",
+"enf": false,
+"frase": 17,
+"s": 46.313,
+"e": 46.483
+},
+{
+"w": "pesado:",
+"enf": false,
+"frase": 17,
+"s": 46.483,
+"e": 46.992
+},
+{
+"w": "o",
+"enf": false,
+"frase": 17,
+"s": 47.436,
+"e": 47.604
+},
+{
+"w": "pedido",
+"enf": false,
+"frase": 17,
+"s": 47.604,
+"e": 48.11
+},
+{
+"w": "disfarçado.",
+"enf": false,
+"frase": 17,
+"s": 48.11,
+"e": 48.784
+},
+{
+"w": "Você",
+"enf": false,
+"frase": 18,
+"s": 49.31,
+"e": 49.596
+},
+{
+"w": "não",
+"enf": false,
+"frase": 18,
+"s": 49.596,
+"e": 49.739
+},
+{
+"w": "explica",
+"enf": false,
+"frase": 18,
+"s": 49.739,
+"e": 50.168
+},
+{
+"w": "para",
+"enf": false,
+"frase": 18,
+"s": 50.168,
+"e": 50.455
+},
+{
+"w": "ser",
+"enf": false,
+"frase": 18,
+"s": 50.455,
+"e": 50.598
+},
+{
+"w": "entendido.",
+"enf": false,
+"frase": 18,
+"s": 50.598,
+"e": 51.17
+},
+{
+"w": "Explica",
+"enf": false,
+"frase": 19,
+"s": 51.617,
+"e": 52.032
+},
+{
+"w": "para",
+"enf": false,
+"frase": 19,
+"s": 52.032,
+"e": 52.308
+},
+{
+"w": "ouvir",
+"enf": false,
+"frase": 19,
+"s": 52.308,
+"e": 52.585
+},
+{
+"w": "que",
+"enf": false,
+"frase": 19,
+"s": 52.585,
+"e": 52.723
+},
+{
+"w": "está",
+"enf": false,
+"frase": 19,
+"s": 52.723,
+"e": 52.999
+},
+{
+"w": "tudo",
+"enf": false,
+"frase": 19,
+"s": 52.999,
+"e": 53.276
+},
+{
+"w": "bem.",
+"enf": false,
+"frase": 19,
+"s": 53.276,
+"e": 53.414
+},
+{
+"w": "Enquanto",
+"enf": false,
+"frase": 20,
+"s": 54.032,
+"e": 54.508
+},
+{
+"w": "espera",
+"enf": false,
+"frase": 20,
+"s": 54.508,
+"e": 54.985
+},
+{
+"w": "esse",
+"enf": false,
+"frase": 20,
+"s": 54.985,
+"e": 55.302
+},
+{
+"w": "sim,",
+"enf": false,
+"frase": 20,
+"s": 55.302,
+"e": 55.461
+},
+{
+"w": "a",
+"enf": false,
+"frase": 20,
+"s": 55.884,
+"e": 56.056
+},
+{
+"w": "decisão",
+"enf": false,
+"frase": 20,
+"s": 56.056,
+"e": 56.572
+},
+{
+"w": "não",
+"enf": false,
+"frase": 20,
+"s": 56.572,
+"e": 56.744
+},
+{
+"w": "é",
+"enf": false,
+"frase": 20,
+"s": 56.744,
+"e": 56.916
+},
+{
+"w": "sua.",
+"enf": false,
+"frase": 20,
+"s": 56.916,
+"e": 57.088
+},
+{
+"w": "É",
+"enf": false,
+"frase": 21,
+"s": 57.568,
+"e": 57.741
+},
+{
+"w": "de",
+"enf": false,
+"frase": 21,
+"s": 57.741,
+"e": 57.915
+},
+{
+"w": "quem",
+"enf": false,
+"frase": 21,
+"s": 57.915,
+"e": 58.089
+},
+{
+"w": "você",
+"enf": false,
+"frase": 21,
+"s": 58.089,
+"e": 58.436
+},
+{
+"w": "está",
+"enf": false,
+"frase": 21,
+"s": 58.436,
+"e": 58.783
+},
+{
+"w": "CONVENCENDO.",
+"enf": true,
+"frase": 21,
+"s": 58.783,
+"e": 59.478
+},
+{
+"w": "Agora",
+"enf": false,
+"frase": 22,
+"s": 60.017,
+"e": 60.445
+},
+{
+"w": "presta",
+"enf": false,
+"frase": 22,
+"s": 60.445,
+"e": 60.731
+},
+{
+"w": "atenção.",
+"enf": false,
+"frase": 22,
+"s": 60.731,
+"e": 61.159
+},
+{
+"w": "Decisão",
+"enf": false,
+"frase": 23,
+"s": 61.833,
+"e": 62.298
+},
+{
+"w": "não",
+"enf": false,
+"frase": 23,
+"s": 62.298,
+"e": 62.453
+},
+{
+"w": "precisa",
+"enf": false,
+"frase": 23,
+"s": 62.453,
+"e": 62.918
+},
+{
+"w": "de",
+"enf": false,
+"frase": 23,
+"s": 62.918,
+"e": 63.073
+},
+{
+"w": "defesa.",
+"enf": false,
+"frase": 23,
+"s": 63.073,
+"e": 63.538
+},
+{
+"w": "Quem",
+"enf": false,
+"frase": 24,
+"s": 64.188,
+"e": 64.391
+},
+{
+"w": "decide,",
+"enf": false,
+"frase": 24,
+"s": 64.391,
+"e": 64.999
+},
+{
+"w": "INFORMA.",
+"enf": true,
+"frase": 24,
+"s": 65.135,
+"e": 65.816
+},
+{
+"w": "Quem",
+"enf": false,
+"frase": 25,
+"s": 66.35,
+"e": 66.544
+},
+{
+"w": "explica",
+"enf": false,
+"frase": 25,
+"s": 66.544,
+"e": 67.126
+},
+{
+"w": "demais,",
+"enf": false,
+"frase": 25,
+"s": 67.126,
+"e": 67.513
+},
+{
+"w": "pede.",
+"enf": false,
+"frase": 25,
+"s": 67.743,
+"e": 68.153
+},
+{
+"w": "Comenta",
+"enf": false,
+"frase": 26,
+"s": 68.714,
+"e": 69.256
+},
+{
+"w": "PONTO",
+"enf": true,
+"frase": 26,
+"s": 69.256,
+"e": 69.617
+},
+{
+"w": "que",
+"enf": false,
+"frase": 26,
+"s": 70.047,
+"e": 70.215
+},
+{
+"w": "eu",
+"enf": false,
+"frase": 26,
+"s": 70.215,
+"e": 70.384
+},
+{
+"w": "mostro",
+"enf": false,
+"frase": 26,
+"s": 70.384,
+"e": 70.72
+},
+{
+"w": "como",
+"enf": false,
+"frase": 26,
+"s": 70.72,
+"e": 71.057
+},
+{
+"w": "dizer",
+"enf": false,
+"frase": 26,
+"s": 71.057,
+"e": 71.393
+},
+{
+"w": "não",
+"enf": false,
+"frase": 26,
+"s": 71.393,
+"e": 71.561
+},
+{
+"w": "em",
+"enf": false,
+"frase": 26,
+"s": 71.561,
+"e": 71.73
+},
+{
+"w": "uma",
+"enf": false,
+"frase": 26,
+"s": 71.73,
+"e": 72.066
+},
+{
+"w": "frase",
+"enf": false,
+"frase": 26,
+"s": 72.066,
+"e": 72.403
+},
+{
+"w": "na",
+"enf": false,
+"frase": 26,
+"s": 72.403,
+"e": 72.571
+},
+{
+"w": "parte",
+"enf": false,
+"frase": 26,
+"s": 72.571,
+"e": 72.907
+},
+{
+"w": "dois.",
+"enf": false,
+"frase": 26,
+"s": 72.907,
+"e": 73.076
+},
+{
+"w": "Quem",
+"enf": false,
+"frase": 27,
+"s": 73.725,
+"e": 73.929
+},
+{
+"w": "explica",
+"enf": false,
+"frase": 27,
+"s": 73.929,
+"e": 74.539
+},
+{
+"w": "demais",
+"enf": false,
+"frase": 27,
+"s": 74.539,
+"e": 74.946
+},
+{
+"w": "está",
+"enf": false,
+"frase": 27,
+"s": 75.382,
+"e": 75.724
+},
+{
+"w": "pedindo",
+"enf": false,
+"frase": 27,
+"s": 75.724,
+"e": 76.236
+},
+{
+"w": "PERMISSÃO.",
+"enf": true,
+"frase": 27,
+"s": 76.236,
+"e": 76.748
+}
+]
