@@ -1,0 +1,13 @@
+# Instale o PyTorch com CUDA ANTES deste arquivo (veja docs/instalacao-windows.md):
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu128
+numpy
+scipy
+soundfile
+# voz local (Qwen3-TTS, Apache-2.0); fixa transformers 4.57.3
+qwen-tts
+# alinhamento palavra a palavra (stable-ts MIT + faster-whisper MIT)
+stable-ts[fw]
+faster-whisper
+# mixagem (Pedalboard GPL-3, uso interno) e volume (pyloudnorm MIT)
+pedalboard
+pyloudnorm

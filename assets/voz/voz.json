@@ -1,0 +1,13 @@
+{
+  "modo": "design",
+  "design_instrucao": "Adult Brazilian Portuguese male voice, deep and low-pitched, calm, cold and analytical. Slow, deliberate pace with firm, short sentences. Serious documentary narrator, no excitement, no smile in the voice, clear diction.",
+  "referencia": "assets/voz/referencia.wav",
+  "referencia_texto": "Você não procrastina. Você terceiriza a decisão para o seu humor. E o humor nunca assina o compromisso.",
+  "tamanho": "1.7B",
+  "pausa_curta": 0.3,
+  "pausa_longa": 0.75,
+  "entre_frases": 0.2,
+  "ritmo": 1.0,
+  "lote": 6,
+  "semente": 7
+}

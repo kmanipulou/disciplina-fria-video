@@ -6,8 +6,10 @@ description: Gera words.json (tempo de cada palavra) e o cues.json versão 2 do 
 # Sincronia palavra a palavra (cues.json v2)
 
 ## 1. Tempos das palavras
-`python src/align_words.py output/<projeto> "assets/audio/<arquivo>"` grava `output/<projeto>/words.json`
-(faster-whisper `small`, português, local). Confira a linha `casadas N/M`: abaixo de ~95%, revise o roteiro x áudio.
+`python src/pipeline.py output/<projeto>` (ou `python src/align_words.py output/<projeto> "assets/audio/<arquivo>"`) grava
+`output/<projeto>/words.json`: alinhamento forçado do texto do roteiro com o áudio (stable-ts + Whisper `large-v3-turbo` na GPU,
+`small` na CPU). Confira a linha `casadas N/M`: abaixo de ~95%, a voz não segue o roteiro (frase pulada ou trocada).
+Nunca estime tempos por energia do áudio: se o Whisper não rodar, peça ao KOJI para rodar o pipeline no PC dele.
 Liste os índices para escrever os cues:
 `python -c "import json;[print(i,w['w']) for i,w in enumerate(json.load(open('output/<projeto>/words.json',encoding='utf-8')))]"`
 

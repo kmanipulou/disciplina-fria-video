@@ -7,7 +7,7 @@ description: Escreve roteiros de 65-78s (175-210 palavras) do Disciplina Fria co
 Baseado no vídeo de melhor desempenho do perfil (83s, 94,8 mil curtidas, 3,3 mil comentários, 20,3 mil salvamentos, 14,3 mil compartilhamentos). Ele funciona porque combina **promessa de poder + lista numerada + pedidos de interação justificados + um item final retido para os comentários**.
 
 ## Duração
-- **175 a 210 palavras** (a voz da ElevenLabs fala ~2,7 palavras/s, o que dá 65-78s). Precisa passar de 60s para entrar na monetização do TikTok.
+- **175 a 210 palavras** (a voz fala ~2,4-2,7 palavras/s, o que dá 65-78s; na voz local, ajuste fino com `ritmo` em `assets/voz/voz.json`). Precisa passar de 60s para entrar na monetização do TikTok.
 - Frases de no máximo 12 palavras. Uma ideia por frase.
 
 ## Estrutura obrigatória (tempos aproximados)
@@ -33,7 +33,7 @@ Baseado no vídeo de melhor desempenho do perfil (83s, 94,8 mil curtidas, 3,3 mi
 - Tom frio e analítico, sem coaching, frases motivacionais genéricas, emojis ou exclamações.
 
 ## Marcações
-- **Voz IA:** `[pausa curta]`, `[pausa longa]`; **CAIXA ALTA** só na palavra de maior ênfase de cada bloco (no máximo 5 no roteiro).
+- **Voz IA:** `[pausa curta]`, `[pausa longa]` (depois de ponto viram silêncio exato; no meio da frase, reticências); **CAIXA ALTA** só na palavra de maior ênfase de cada bloco (no máximo 5 no roteiro).
 - **Motor (apenas nas seções, nunca no texto limpo):** `{CTA:comentario:PALAVRA}`, `{CTA:compartilhar}`, `{CTA:salvar}`, `{CTA:parte2:PALAVRA2}`, `{LISTA:1}`, `{LISTA:2}`, `{LISTA:3}`, colocadas no início da frase onde o elemento deve aparecer. O `designer-motion` transforma isso em elementos do `cues.json`.
 
 ## Saídas
