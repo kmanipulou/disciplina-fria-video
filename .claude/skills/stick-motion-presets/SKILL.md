@@ -16,7 +16,6 @@ Layout 1080x1920: elementos no topo (y 250-560), legenda em y 640, boneco de y 7
 | `calm` | **mãos levantadas** (defensivo) | desculpa, cansaço, "não sou eu" |
 | `impact` | fumando, frio (fumaça animada) | conclusão fria, alívio, "eu de amanhã" |
 | `transition` | fumando, variação | pausa, virada lenta |
-
 | `personagem_perfil-cigarro_frieza_v01` | perfil, cigarro na boca (fumaça animada) | desdém, superioridade fria |
 | `personagem_revolver_ameaca_v01` | revólver erguido | risco, consequência séria |
 | `personagem_engrenagem-bengala_calculo_v01` | engrenagem na mão, bengala, grade | plano calculado, sistema |
