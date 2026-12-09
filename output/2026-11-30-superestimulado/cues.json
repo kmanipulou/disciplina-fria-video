@@ -46,11 +46,15 @@
     {"palavra": 141, "pose": "impact", "anim": "firme", "camera": "estavel", "transicao": "flash",
      "elementos": [{"tipo": "quadro", "palavra": 141}]},
     {"palavra": 144, "pose": "neutral", "anim": "respira", "camera": "push", "transicao": "whip",
-     "elementos": [{"tipo": "seta", "palavra": 150, "de": [260, 420], "para": [820, 420], "rotulo": "TE CANSA"}]},
+     "elementos": []},
+    {"palavra": 150, "pose": "pointing", "anim": "avanca", "camera": "push", "transicao": "whip",
+     "elementos": [{"tipo": "seta", "palavra": 151, "de": [260, 420], "para": [820, 420], "rotulo": "TE CANSA"}]},
     {"palavra": 157, "pose": "thinking", "anim": "avanca", "camera": "push", "transicao": "whip",
      "elementos": [{"tipo": "comparativo", "palavra": 157, "esq": "PARAR", "esq_sub": "O CORPO", "dir": "REDUZIR", "dir_sub": "A ENTRADA", "dir_palavra": 163}]},
     {"palavra": 167, "pose": "pointing", "anim": "entra", "camera": "push", "transicao": "zoom",
      "elementos": [{"tipo": "cta_parte2", "palavra": 167, "palavra_chave": "RESET"}]},
+    {"palavra": 172, "pose": "thinking", "anim": "respira", "camera": "pull", "transicao": "whip",
+     "elementos": [{"tipo": "calendario", "palavra": 175, "cabecalho": "PROTOCOLO", "texto": "7 DIAS", "periodo": 0.3, "vezes": 0}]},
     {"palavra": 180, "pose": "personagem_perfil-cigarro_frieza_v01", "anim": "impacto", "camera": "zoom_rosto", "transicao": "glitch",
      "elementos": [{"tipo": "linhas", "palavra": 185}]}
   ]
