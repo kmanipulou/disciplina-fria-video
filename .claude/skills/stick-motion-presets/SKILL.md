@@ -16,8 +16,28 @@ Layout 1080x1920: elementos no topo (y 250-560), legenda em y 640, boneco de y 7
 | `calm` | **mãos levantadas** (defensivo) | desculpa, cansaço, "não sou eu" |
 | `impact` | fumando, frio (fumaça animada) | conclusão fria, alívio, "eu de amanhã" |
 | `transition` | fumando, variação | pausa, virada lenta |
+| `personagem_perfil-cigarro_frieza_v01` | perfil, cigarro na boca (fumaça animada) | desdém, superioridade fria |
+| `personagem_revolver_ameaca_v01` | revólver erguido | risco, consequência séria |
+| `personagem_engrenagem-bengala_calculo_v01` | engrenagem na mão, bengala, grade | plano calculado, sistema |
+| `personagem_cortando-fios_ruptura_v01` | belisca fios de marionete, um arrebenta | romper manipulação ou vício |
+| `personagem_mao-queixo-perfil_reflexao_v01` | perfil, mão no queixo | reflexão, "repara nisso" |
+| `personagem_ampulheta_urgencia_v01` | ampulheta no peito | tempo passando, adiamento |
+| `personagem_bracos-cruzados-pantera_vigilancia_v01` | braços cruzados, pantera discreta | limite, firmeza |
+| `personagem_cartas_estrategia_v01` | cartas em leque | esconder o jogo, estratégia |
+| `personagem_espelho_autoengano_v01` | espelho de mão | autoengano |
+| `personagem_chave_solucao_v01` | chave antiga erguida | a solução, parte 2 |
+| `personagem_rei-xadrez_controle_v01` | rei do xadrez nos dedos | controle, quem move as peças |
+| `personagem_mascara_disfarce_v01` | máscara branca na mão | fingir, máscara social |
+| `personagem_labirinto_mecanismo_v01` | disco-labirinto | mecanismo psicológico, armadilha |
+| `personagem_maos-bolso_silencio_v01` | mãos no bolso, cabeça baixa | silêncio, não reagir |
+| `personagem_corvo_presagio_v01` | corvo no ombro | aviso, mau presságio |
+| `personagem_tirando-luva_preparo_v01` | tira a luva, bengala, grade | começar o trabalho |
+| `personagem_pantera-ombro_dominio_v01` | braços cruzados, pantera no ombro | domínio dos impulsos |
+| `personagem_pantera-sombra_instinto_v01` | pantera grande atrás | impulso, vício, lado sombra |
+| `personagem_bengala_autoridade_v01` | mão na bengala, grade | autoridade calma |
+| `personagem_tocando-chapeu_despedida_v01` | toca a aba do chapéu | encerramento, CTA final |
 
-Poses novas (`personagem_<pose>_<emocao>_vNN`) ficam em `assets/stick/repertorio.json` e valem no `cues.json` pelo `id`, assim como as 6 originais.
+Fonte da verdade: `assets/stick/repertorio.json` (descrição, emoção, adereços e `usar_para` de cada pose) e a folha visual `assets/stick/qa/repertorio_folha.jpg`. Abra a folha antes de escolher poses: o nome pode enganar. Toda pose usada no `cues.json` precisa estar em `assets/brand/style.json` → `stick.poses` (é o que o motor carrega). As poses "plano-medio" (figura menor, traço fino) contrastam com as de busto; evite alternar as duas famílias em cortes seguidos.
 
 ## anim (boneco)
 `respira` (padrão) · `entra` (mola de baixo) · `impacto` (soco de escala + tremor) · `giro` (desliza lateral inclinado) · `recua` (afasta = perde força) · `avanca` (aproxima = pressão) · `firme`

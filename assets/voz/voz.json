@@ -1,8 +1,8 @@
 {
-  "modo": "design",
+  "modo": "clone",
   "design_instrucao": "Adult Brazilian Portuguese male voice, deep and low-pitched, calm, cold and analytical. Slow, deliberate pace with firm, short sentences. Serious documentary narrator, no excitement, no smile in the voice, clear diction.",
   "referencia": "assets/voz/referencia.wav",
-  "referencia_texto": "Você não procrastina. Você terceiriza a decisão para o seu humor. E o humor nunca assina o compromisso.",
+  "referencia_texto": "Ninguém te manipula. Você entrega os fios. No trabalho, no namoro, na família. Quem sabe puxar esses fios decide por você. Pouca gente aguenta ouvir isso. Porque a culpa não é só do outro.",
   "tamanho": "1.7B",
   "pausa_curta": 0.3,
   "pausa_longa": 0.75,

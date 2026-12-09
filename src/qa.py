@@ -71,11 +71,15 @@ def check(proj: Path) -> list[tuple[str, str, str]]:
     wf = proj / "words.json"
     if wf.exists():
         words = json.loads(wf.read_text(encoding="utf-8"))
-        ruins = [i for i, w in enumerate(words) if w["e"] - w["s"] < .05 or (i and w["s"] < words[i - 1]["s"])]
+        # palavra curta com duração ~0 é normal no alinhamento; suspeita = fora de ordem ou palavra longa "sumida"
+        def ruim(i, w):
+            letras = sum(c.isalpha() for c in w["w"])
+            return (i and w["s"] < words[i - 1]["s"]) or (letras > 3 and w["e"] - w["s"] < .05)
+        ruins = [i for i, w in enumerate(words) if ruim(i, w)]
         frac = len(ruins) / max(1, len(words))
         nivel = "OK" if frac < .03 else "REVISAR"
         add(nivel, "sincronia", f"{len(words)} palavras, {len(ruins)} suspeitas"
-            + (f" (índices {ruins[:12]})" if ruins else ""))
+            + (f" (índices {ruins})" if ruins else ""))
 
     # 4. ritmo: nenhuma cena com mais de 4 s
     tlf = proj / "_build" / "timeline.json"
