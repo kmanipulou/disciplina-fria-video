@@ -10,7 +10,8 @@
       "aderecos": [],
       "enquadramento": "busto, perfil voltado à esquerda",
       "traco_px": 16,
-      "origem": "original"
+      "origem": "original",
+      "usar_para": "abertura, afirmação seca, fato frio dito sem emoção"
     },
     {
       "id": "thinking",
@@ -20,7 +21,8 @@
       "aderecos": [],
       "enquadramento": "busto 3/4, mão em primeiro plano",
       "traco_px": 16,
-      "origem": "original"
+      "origem": "original",
+      "usar_para": "pergunta ao espectador, dúvida, 'pense nisso', análise de um mecanismo"
     },
     {
       "id": "pointing",
@@ -30,7 +32,8 @@
       "aderecos": [],
       "enquadramento": "busto frontal, mão grande à esquerda",
       "traco_px": 12,
-      "origem": "original"
+      "origem": "original",
+      "usar_para": "acusação direta ('você...'), confronto, CTA para comentar"
     },
     {
       "id": "calm",
@@ -40,7 +43,8 @@
       "aderecos": [],
       "enquadramento": "busto frontal, mãos nas laterais",
       "traco_px": 12,
-      "origem": "original"
+      "origem": "original",
+      "usar_para": "desculpa, autoengano, 'não é culpa minha', rendição"
     },
     {
       "id": "impact",
@@ -57,7 +61,8 @@
       "fumaca": [
         0.155,
         0.43
-      ]
+      ],
+      "usar_para": "virada fria, conclusão que dói, pausa depois de uma verdade"
     },
     {
       "id": "transition",
@@ -74,7 +79,8 @@
       "fumaca": [
         0.15,
         0.44
-      ]
+      ],
+      "usar_para": "pausa entre blocos, transição para o próximo item da lista"
     },
     {
       "id": "personagem_perfil-cigarro_frieza_v01",
@@ -86,7 +92,280 @@
         "fumaca"
       ],
       "origem": "assets/stick/svg/personagem_perfil-cigarro_frieza_v01.svg",
-      "traco_px": 15.2
+      "traco_px": 15.2,
+      "usar_para": "desdém, 'pouca gente aguenta ouvir isso', frase de superioridade fria",
+      "fumaca": [
+        0.267,
+        0.433
+      ],
+      "enquadramento": "busto perfil voltado à esquerda, cigarro na boca"
+    },
+    {
+      "id": "personagem_revolver_ameaca_v01",
+      "arquivo": "personagem_revolver_ameaca_v01.png",
+      "descricao": "segura um revólver apontado para cima, rosto na sombra",
+      "emocao": "ameaça",
+      "aderecos": [
+        "revolver"
+      ],
+      "origem": "assets/stick/Armed Threat.jpg",
+      "traco_px": 14.0,
+      "enquadramento": "busto 3/4, revólver erguido ao lado do chapéu",
+      "familia": "busto",
+      "usar_para": "risco real, consequência séria, 'isso vai te custar caro'"
+    },
+    {
+      "id": "personagem_engrenagem-bengala_calculo_v01",
+      "arquivo": "personagem_engrenagem-bengala_calculo_v01.png",
+      "descricao": "frontal, segura uma engrenagem-labirinto e apoia a outra mão na bengala, encostado na grade",
+      "emocao": "cálculo",
+      "aderecos": [
+        "engrenagem-labirinto",
+        "bengala",
+        "grade"
+      ],
+      "origem": "assets/stick/Calculated Labyrinth.jpg",
+      "traco_px": 4.0,
+      "enquadramento": "meio corpo frontal, grade ao fundo",
+      "familia": "plano-medio",
+      "usar_para": "plano calculado, sistema, 'quem pensa à frente decide'"
+    },
+    {
+      "id": "personagem_cortando-fios_ruptura_v01",
+      "arquivo": "personagem_cortando-fios_ruptura_v01.png",
+      "descricao": "meio corpo 3/4, mão erguida segura e belisca fios de marionete que descem do alto; um fio arrebentando (sem tesoura)",
+      "emocao": "ruptura",
+      "aderecos": [
+        "fios"
+      ],
+      "origem": "assets/stick/Cutting Threads.jpg",
+      "traco_px": 5.7,
+      "enquadramento": "meio corpo 3/4",
+      "familia": "plano-medio",
+      "usar_para": "cortar a manipulação ou o vício, romper um padrão, libertação"
+    },
+    {
+      "id": "personagem_mao-queixo-perfil_reflexao_v01",
+      "arquivo": "personagem_mao-queixo-perfil_reflexao_v01.png",
+      "descricao": "de perfil, mão no queixo, olhando para baixo",
+      "emocao": "reflexão",
+      "aderecos": [],
+      "origem": "assets/stick/Deep Thought.jpg",
+      "traco_px": 10.0,
+      "enquadramento": "busto de perfil, linha fina",
+      "familia": "plano-medio",
+      "usar_para": "reflexão silenciosa, constatação íntima, 'repara nisso'"
+    },
+    {
+      "id": "personagem_ampulheta_urgencia_v01",
+      "arquivo": "personagem_ampulheta_urgencia_v01.png",
+      "descricao": "frontal, segura uma ampulheta na altura do peito",
+      "emocao": "urgência",
+      "aderecos": [
+        "ampulheta"
+      ],
+      "origem": "assets/stick/Fading Time.jpg",
+      "traco_px": 6.3,
+      "enquadramento": "meio corpo frontal",
+      "familia": "plano-medio",
+      "usar_para": "tempo passando, adiamento, 'cada dia que você empurra'"
+    },
+    {
+      "id": "personagem_bracos-cruzados-pantera_vigilancia_v01",
+      "arquivo": "personagem_bracos-cruzados-pantera_vigilancia_v01.png",
+      "descricao": "braços cruzados, pantera quase invisível no escuro atrás do ombro direito",
+      "emocao": "vigilância",
+      "aderecos": [
+        "pantera"
+      ],
+      "origem": "assets/stick/Guarded Presence.jpg",
+      "traco_px": 7.2,
+      "enquadramento": "meio corpo frontal, pantera discreta atrás do ombro",
+      "familia": "plano-medio",
+      "usar_para": "postura firme, limite, vigilância contra a recaída"
+    },
+    {
+      "id": "personagem_cartas_estrategia_v01",
+      "arquivo": "personagem_cartas_estrategia_v01.png",
+      "descricao": "segura cartas em leque na altura do rosto, escondendo o jogo",
+      "emocao": "estratégia",
+      "aderecos": [
+        "cartas"
+      ],
+      "origem": "assets/stick/Hidden Cards.png",
+      "traco_px": 12.8,
+      "enquadramento": "busto 3/4, cartas em leque",
+      "familia": "busto",
+      "usar_para": "esconder o jogo, estratégia, não revelar as intenções"
+    },
+    {
+      "id": "personagem_espelho_autoengano_v01",
+      "arquivo": "personagem_espelho_autoengano_v01.png",
+      "descricao": "segura um espelho de mão que mostra uma silhueta",
+      "emocao": "autoengano",
+      "aderecos": [
+        "espelho"
+      ],
+      "origem": "assets/stick/Hidden Reflection.jpg",
+      "traco_px": 12.8,
+      "enquadramento": "busto 3/4, espelho de mão",
+      "familia": "busto",
+      "usar_para": "autoengano, a imagem que você vende para si mesmo"
+    },
+    {
+      "id": "personagem_chave_solucao_v01",
+      "arquivo": "personagem_chave_solucao_v01.png",
+      "descricao": "segura uma chave antiga erguida",
+      "emocao": "solução",
+      "aderecos": [
+        "chave"
+      ],
+      "origem": "assets/stick/Holding Key.jpg",
+      "traco_px": 13.4,
+      "enquadramento": "busto 3/4, chave antiga",
+      "familia": "busto",
+      "usar_para": "a solução, o item que destrava, a parte 2 / resposta"
+    },
+    {
+      "id": "personagem_rei-xadrez_controle_v01",
+      "arquivo": "personagem_rei-xadrez_controle_v01.png",
+      "descricao": "segura o rei do xadrez entre os dedos, outra mão no bolso",
+      "emocao": "controle",
+      "aderecos": [
+        "rei-xadrez"
+      ],
+      "origem": "assets/stick/Holding King.jpg",
+      "traco_px": 6.0,
+      "enquadramento": "meio corpo 3/4",
+      "familia": "plano-medio",
+      "usar_para": "controle, quem move as peças, decisão própria"
+    },
+    {
+      "id": "personagem_mascara_disfarce_v01",
+      "arquivo": "personagem_mascara_disfarce_v01.png",
+      "descricao": "segura uma máscara branca de teatro afastada do rosto",
+      "emocao": "disfarce",
+      "aderecos": [
+        "mascara",
+        "pantera"
+      ],
+      "origem": "assets/stick/Holding Mask.jpg",
+      "traco_px": 6.0,
+      "enquadramento": "meio corpo 3/4, pantera discreta",
+      "familia": "plano-medio",
+      "usar_para": "máscara social, fingir, a pessoa que você mostra"
+    },
+    {
+      "id": "personagem_labirinto_mecanismo_v01",
+      "arquivo": "personagem_labirinto_mecanismo_v01.png",
+      "descricao": "mostra um disco-labirinto com engrenagens",
+      "emocao": "mecanismo",
+      "aderecos": [
+        "labirinto",
+        "pantera"
+      ],
+      "origem": "assets/stick/Labyrinth Mechanics.jpg",
+      "traco_px": 6.0,
+      "enquadramento": "meio corpo 3/4, pantera discreta",
+      "familia": "plano-medio",
+      "usar_para": "mecanismo psicológico, armadilha mental, 'é assim que funciona'"
+    },
+    {
+      "id": "personagem_maos-bolso_silencio_v01",
+      "arquivo": "personagem_maos-bolso_silencio_v01.png",
+      "descricao": "de pé, mãos nos bolsos, cabeça baixa",
+      "emocao": "silêncio",
+      "aderecos": [],
+      "origem": "assets/stick/Quiet Stance.jpg",
+      "traco_px": 6.0,
+      "enquadramento": "meio corpo 3/4, figura estreita",
+      "familia": "plano-medio",
+      "usar_para": "silêncio, não reagir, disciplina sem plateia"
+    },
+    {
+      "id": "personagem_corvo_presagio_v01",
+      "arquivo": "personagem_corvo_presagio_v01.png",
+      "descricao": "corvo pousado no ombro",
+      "emocao": "presságio",
+      "aderecos": [
+        "corvo"
+      ],
+      "origem": "assets/stick/Raven Messenger.jpg",
+      "traco_px": 11.3,
+      "enquadramento": "busto 3/4, corvo no ombro",
+      "familia": "busto",
+      "usar_para": "aviso, mau presságio, 'o que vem depois se você continuar'"
+    },
+    {
+      "id": "personagem_tirando-luva_preparo_v01",
+      "arquivo": "personagem_tirando-luva_preparo_v01.png",
+      "descricao": "frontal, tira a luva de uma mão, bengala apoiada na grade",
+      "emocao": "preparo",
+      "aderecos": [
+        "luva",
+        "bengala",
+        "grade"
+      ],
+      "origem": "assets/stick/Removing Glove.jpg",
+      "traco_px": 5.7,
+      "enquadramento": "meio corpo frontal, grade ao fundo",
+      "familia": "plano-medio",
+      "usar_para": "começar o trabalho, preparo, 'agora é com você'"
+    },
+    {
+      "id": "personagem_pantera-ombro_dominio_v01",
+      "arquivo": "personagem_pantera-ombro_dominio_v01.png",
+      "descricao": "braços cruzados, pantera com olhos acesos sobre o ombro (fonte: Shadow Companion.jpg, mancha branca removida)",
+      "emocao": "domínio",
+      "aderecos": [
+        "pantera"
+      ],
+      "origem": "assets/stick/fontes/shadow-companion_limpo.png",
+      "traco_px": 6.0,
+      "enquadramento": "meio corpo frontal, pantera visível no ombro",
+      "familia": "plano-medio",
+      "usar_para": "domínio dos impulsos, força contida, controle do instinto"
+    },
+    {
+      "id": "personagem_pantera-sombra_instinto_v01",
+      "arquivo": "personagem_pantera-sombra_instinto_v01.png",
+      "descricao": "pantera grande atrás dele com a cauda em arco por cima",
+      "emocao": "instinto",
+      "aderecos": [
+        "pantera"
+      ],
+      "origem": "assets/stick/Shadow Instinct.jpg",
+      "traco_px": 6.0,
+      "enquadramento": "meio corpo 3/4, pantera grande envolvendo a figura",
+      "familia": "plano-medio",
+      "usar_para": "instinto/impulso que te persegue, o lado sombra, vício"
+    },
+    {
+      "id": "personagem_bengala_autoridade_v01",
+      "arquivo": "personagem_bengala_autoridade_v01.png",
+      "descricao": "frontal, encostado na grade, mão na bengala, outra no bolso",
+      "emocao": "autoridade",
+      "aderecos": [
+        "bengala",
+        "grade"
+      ],
+      "origem": "assets/stick/Silent Control.jpg",
+      "traco_px": 4.5,
+      "enquadramento": "meio corpo frontal, grade ao fundo",
+      "familia": "plano-medio",
+      "usar_para": "autoridade calma, quem manda na própria rotina"
+    },
+    {
+      "id": "personagem_tocando-chapeu_despedida_v01",
+      "arquivo": "personagem_tocando-chapeu_despedida_v01.png",
+      "descricao": "toca a aba do chapéu com dois dedos",
+      "emocao": "despedida",
+      "aderecos": [],
+      "origem": "assets/stick/Tipping Hat.jpg",
+      "traco_px": 14.0,
+      "enquadramento": "busto 3/4, mão na aba",
+      "familia": "busto",
+      "usar_para": "encerramento, despedida, CTA final / 'até a parte 2'"
     }
   ]
 }

@@ -14,7 +14,7 @@ Se o `roteiro.md` não trouxer a seção `Lista de poses`, extraia uma pose por 
 | p01 | perfil, cigarro na boca, olhar para baixo | frieza | cigarro, fumaça | "O alívio é imediato." | reaproveitar: `impact` |
 | p02 | olha o relógio de pulso, braço erguido | pressa, pressão | relógio | "E quando o amanhã chega," | nova: `personagem_relogio-pulso_pressao_v01` |
 
-Mire em 6 a 10 poses por vídeo: as 6 do repertório mais 0 a 4 novas. Pose nova só se o gesto mudar o sentido da cena.
+Mire em 6 a 10 poses por vídeo, escolhidas entre as 26 do repertório (6 originais + 20 novas; veja `usar_para` em `assets/stick/repertorio.json` e a folha `assets/stick/qa/repertorio_folha.jpg`), mais 0 a 2 novas. Pose nova só se nenhuma do repertório servir e o gesto mudar o sentido da cena.
 
 ## 2. Decisão: reaproveitar antes de desenhar
 Para cada linha, compare com o repertório (descrição, emoção, adereços, enquadramento), nesta ordem:
