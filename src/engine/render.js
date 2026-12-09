@@ -30,12 +30,16 @@ async function openPage(browser, port, tl) {
   const err = await page.evaluate(() => window.READY_ERR); if (err) throw new Error(err);
   return page;
 }
+// VIDEO_ENCODER=h264_nvenc (make_video.py --gpu) codifica na placa NVIDIA; padrão: libx264 no processador
+const ENC = process.env.VIDEO_ENCODER === 'h264_nvenc'
+  ? ['-c:v', 'h264_nvenc', '-preset', 'p5', '-tune', 'hq', '-rc', 'vbr', '-cq', '19', '-b:v', '0']
+  : ['-c:v', 'libx264', '-preset', 'medium', '-crf', '17'];
 const frameJpg = (page, f) => page.evaluate(f => { renderFrame(f); return grab(.95); }, f).then(d => Buffer.from(d.split(',')[1], 'base64'));
 
 async function renderRange(browser, port, tl, f0, f1, outF) {
   const page = await openPage(browser, port, tl);
   const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', '30', '-c:v', 'mjpeg', '-i', '-',
-    '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', '-r', '30', outF], { stdio: ['pipe', 'inherit', 'inherit'] });
+    ...ENC, '-pix_fmt', 'yuv420p', '-r', '30', outF], { stdio: ['pipe', 'inherit', 'inherit'] });
   for (let f = f0; f < f1; f++) {
     const b = await frameJpg(page, f);
     if (!ff.stdin.write(b)) await new Promise(r => ff.stdin.once('drain', r));

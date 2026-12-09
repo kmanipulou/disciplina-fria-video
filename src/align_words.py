@@ -1,23 +1,27 @@
-"""Tempos palavra por palavra da voz, em português (faster-whisper, roda local).
+"""Tempos palavra por palavra da voz, em português (stable-ts + faster-whisper, roda local).
 
 Uso (na raiz do repositório):
     python src/align_words.py output/<projeto> "assets/audio/<arquivo>"
 
 Lê o "Texto limpo para voz IA" de output/<projeto>/roteiro.md, ouve o áudio e grava
 output/<projeto>/words.json: [{"w", "s", "e", "enf", "frase"}, ...].
-As palavras saem com a grafia do roteiro; os tempos vêm do áudio.
+As palavras saem com a grafia do roteiro; os tempos vêm do alinhamento forçado do texto do
+roteiro com o áudio (stable-ts, MIT), com Whisper large-v3-turbo na GPU NVIDIA quando houver.
 Palavras em CAIXA ALTA no roteiro ganham "enf": true (ênfase visual + câmera + SFX).
 Lógica de casamento roteiro x áudio adaptada de claude-animation-skills (MIT, Artem Novitckii).
 """
 import difflib
 import json
+import os
 import re
 import sys
 import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-MODEL = "small"  # ~480 MB, baixado uma vez para ~/.cache/huggingface
+MODEL_GPU = "large-v3-turbo"  # ~1,6 GB, baixado uma vez para ~/.cache/huggingface (RTX: ~3 s por vídeo)
+MODEL_CPU = "small"  # sem placa NVIDIA
+# troque com as variáveis WHISPER_MODEL e WHISPER_DEVICE (cuda/cpu)
 
 
 def norm(w: str) -> str:
@@ -44,24 +48,45 @@ def script_words(roteiro: Path) -> list[dict]:
     return words
 
 
-def heard_words(audio: str) -> tuple[list[tuple[str, float, float]], float]:
+def _model():
+    """faster-whisper via stable-ts: GPU (CUDA) se houver, senão CPU com modelo menor."""
+    import stable_whisper
+
+    dev = os.environ.get("WHISPER_DEVICE")
+    if not dev:
+        try:
+            import ctranslate2
+            dev = "cuda" if ctranslate2.get_cuda_device_count() > 0 else "cpu"
+        except Exception:  # noqa: BLE001
+            dev = "cpu"
+    name = os.environ.get("WHISPER_MODEL") or (MODEL_GPU if dev == "cuda" else MODEL_CPU)
+    ctype = "float16" if dev == "cuda" else "int8"
+    print(f"whisper: {name} em {dev} ({ctype})")
+    return stable_whisper.load_faster_whisper(name, device=dev, compute_type=ctype)
+
+
+def heard_words(audio: str, text: str | None = None) -> tuple[list[tuple[str, float, float]], float]:
+    """Com `text`: alinhamento forçado (stable-ts) do texto exato do roteiro com o áudio.
+    Sem `text`, ou se o alinhamento falhar: transcrição com tempos por palavra."""
     import subprocess
 
     import numpy as np
-    from faster_whisper import WhisperModel
 
     # decodifica com o ffmpeg do sistema (evita depender do PyAV)
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-f", "f32le", "-ac", "1",
                           "-ar", "16000", "-"], capture_output=True, check=True).stdout
-    pcm = np.frombuffer(raw, dtype=np.float32)
-    model = WhisperModel(MODEL, device="cpu", compute_type="int8")
-    segs, info = model.transcribe(pcm, language="pt", word_timestamps=True,
-                                  vad_filter=False, beam_size=5)
-    out = []
-    for seg in segs:
-        for w in seg.words or []:
-            out.append((w.word.strip(), float(w.start), float(w.end)))
-    return out, float(info.duration)
+    pcm = np.frombuffer(raw, dtype=np.float32).copy()
+    dur = len(pcm) / 16000
+    model = _model()
+    res = None
+    if text:
+        res = model.align(pcm, text, language="pt", failure_threshold=0.35)
+        if res is None:
+            print("alinhamento forçado falhou; caindo para transcrição")
+    if res is None:
+        res = model.transcribe(pcm, language="pt", word_timestamps=True, vad=True, beam_size=5)
+    out = [(w.word.strip(), float(w.start), float(w.end)) for w in res.all_words() if w.word.strip()]
+    return out, dur
 
 
 def align(script: list[dict], heard, dur: float) -> list[dict]:
@@ -99,7 +124,8 @@ def align(script: list[dict], heard, dur: float) -> list[dict]:
 def main(proj: str, audio: str) -> None:
     p = (ROOT / proj).resolve()
     script = script_words(p / "roteiro.md")
-    heard, dur = heard_words(str((ROOT / audio).resolve()))
+    text = " ".join(w["w"] for w in script)
+    heard, dur = heard_words(str((ROOT / audio).resolve()), text)
     words = align(script, heard, dur)
     (p / "words.json").write_text(json.dumps(words, ensure_ascii=False, indent=0), encoding="utf-8")
     print(" ".join(f"{w['w']}@{w['s']:.2f}" for w in words[:16]), "...")

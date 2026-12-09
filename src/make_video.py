@@ -4,13 +4,15 @@ Uso (na raiz do repositório):
     python src/make_video.py output/<projeto> "assets/audio/<arquivo>"            # vídeo completo
     python src/make_video.py output/<projeto> "<audio>" --stills 0.5,16.3,38      # só quadros de checagem
     python src/make_video.py output/<projeto> "<audio>" --realinhar               # refaz words.json
+    python src/make_video.py output/<projeto> "<audio>" --gpu                     # codifica na placa NVIDIA
 
 Entradas: output/<projeto>/roteiro.md, cues.json (versão 2) e o áudio.
 Saídas:   words.json, render.mp4, preview.jpg (folha de contato com a área segura do TikTok),
-          _build/ (timeline.json, mix.wav; pode apagar).
+          qa.md (checagem automática), _build/ (timeline.json, mix.wav; pode apagar).
 """
 import argparse
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -20,6 +22,7 @@ import soundfile as sf
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import align_words  # noqa: E402
+import qa  # noqa: E402
 import sfx  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -73,7 +76,7 @@ def build_timeline(proj: Path, words: list, voice_dur: float) -> dict:
         fumaca = {p["id"]: p["fumaca"] for p in json.loads(rep.read_text(encoding="utf-8"))["poses"] if p.get("fumaca")}
     return {"fps": STYLE["canvas"]["fps"], "dur": dur, "lead": lead, "pose_dir": STYLE["stick"]["dir"],
             "poses": poses, "fumaca": fumaca, "words": words, "cenas": cenas,
-            "trilha_ganho": cues.get("trilha_ganho", .16)}
+            "trilha_ganho": cues.get("trilha_ganho", .16), "trilha_duck": cues.get("trilha_duck", .6)}
 
 
 def contact_sheet(video: Path, out: Path, dur: float):
@@ -91,6 +94,7 @@ def main():
     ap.add_argument("projeto"); ap.add_argument("audio")
     ap.add_argument("--stills"); ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--realinhar", action="store_true")
+    ap.add_argument("--gpu", action="store_true", help="codifica o vídeo na placa NVIDIA (h264_nvenc)")
     a = ap.parse_args()
     proj = (ROOT / a.projeto).resolve(); audio = str((ROOT / a.audio).resolve())
     build = proj / "_build"; build.mkdir(exist_ok=True)
@@ -110,19 +114,23 @@ def main():
         print("stills em", proj / "stills"); return
 
     i0 = int(tl["lead"] * sfx.SR)
+    lufs = STYLE["audio"]["target_lufs"]
     mixed = sfx.mix(tl, voz[i0:], sfx.SR)
+    mixed, lu = sfx.normalize(mixed, lufs, peak_db=-2.5)  # pyloudnorm: volume exato; folga para o pico que o AAC cria
     sf.write(build / "mix.wav", mixed, sfx.SR)
     silent = build / "silent.mp4"
-    subprocess.run(node + ["video", rel(tlf), rel(silent), str(a.workers)], check=True, cwd=ROOT)
+    env = {**os.environ, **({"VIDEO_ENCODER": "h264_nvenc"} if a.gpu else {})}
+    subprocess.run(node + ["video", rel(tlf), rel(silent), str(a.workers)], check=True, cwd=ROOT, env=env)
     final = proj / "render.mp4"
-    lufs = STYLE["audio"]["target_lufs"]
+    af = ("anull" if lu is not None else
+          f"alimiter=limit=0.8:attack=2:release=60,loudnorm=I={lufs}:TP=-1.5:LRA=9")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(silent), "-i", str(build / "mix.wav"),
-                    "-map", "0:v", "-map", "1:a", "-c:v", "copy",
-                    "-af", f"alimiter=limit=0.8:attack=2:release=60,loudnorm=I={lufs}:TP=-1.5:LRA=9",
+                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", af,
                     "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart",
                     str(final)], check=True)
     contact_sheet(final, proj / "preview.jpg", tl["dur"])
     print(f"render: {final} ({tl['dur']:.1f}s)  |  checagem: {proj / 'preview.jpg'}")
+    qa.main(proj)
 
 
 if __name__ == "__main__":

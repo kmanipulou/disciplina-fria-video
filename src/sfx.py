@@ -183,15 +183,88 @@ def auto_sfx(tl, dur):
     return s
 
 
+def voice_chain(vo):
+    """Tratamento da voz com Pedalboard (Spotify, GPL-3, uso interno): corta grave, tira o
+    chiado agudo, comprime para a voz ficar presente e constante, e limita picos."""
+    try:
+        from pedalboard import Compressor, HighpassFilter, HighShelfFilter, PeakFilter, Pedalboard
+    except ImportError:  # sem pedalboard: tratamento antigo
+        vo = hp(vo, 80)
+        return vo / (np.max(np.abs(vo)) + 1e-9) * .9
+    vo = vo / (np.max(np.abs(vo)) + 1e-9) * .7
+    board = Pedalboard([
+        HighpassFilter(cutoff_frequency_hz=85),
+        PeakFilter(cutoff_frequency_hz=250, gain_db=-2.0, q=1.0),      # tira o "abafado"
+        PeakFilter(cutoff_frequency_hz=6500, gain_db=-3.0, q=2.5),     # de-esser simples (sibilância)
+        HighShelfFilter(cutoff_frequency_hz=9000, gain_db=-1.5),
+        Compressor(threshold_db=-20, ratio=3.0, attack_ms=6, release_ms=90),
+        Compressor(threshold_db=-8, ratio=8.0, attack_ms=1, release_ms=60),  # segura picos
+    ])
+    out = board(vo.astype(np.float32)[None, :], SR)[0].astype(np.float64)
+    return out / (np.max(np.abs(out)) + 1e-9) * .9
+
+
+def ducking(VO, depth=.6, attack=.03, release=.35):
+    """Envelope da voz (ataque rápido, soltura lenta) -> ganho da trilha: abaixa sob a fala."""
+    env = np.abs(VO)
+    hop = int(SR * .01)
+    n = len(env) // hop + 1
+    blocks = np.array([env[k * hop:(k + 1) * hop].max(initial=0) for k in range(n)])
+    a, r = np.exp(-.01 / attack), np.exp(-.01 / release)
+    sm = np.zeros(n); y = 0.0
+    for k, x in enumerate(blocks):
+        c = a if x > y else r
+        y = c * y + (1 - c) * x
+        sm[k] = y
+    g = 1 - depth * np.clip(sm / .08, 0, 1)
+    return np.interp(np.arange(len(VO)), np.arange(n) * hop, g)
+
+
+def loudness(x, sr=SR):
+    """LUFS integrado (pyloudnorm, MIT); None se não instalado."""
+    try:
+        import pyloudnorm as pyln
+    except ImportError:
+        return None
+    return float(pyln.Meter(sr).integrated_loudness(x))
+
+
+def limiter(x, peak_db=-1.5, look=.005, release=.08):
+    """Limitador com antecipação: ganho = min(1, teto/|x|), mínimo numa janela e suavizado."""
+    from scipy.ndimage import minimum_filter1d, uniform_filter1d
+    ceil = 10 ** (peak_db / 20)
+    a = np.max(np.abs(x), axis=1) if x.ndim == 2 else np.abs(x)
+    g0 = np.minimum(1.0, ceil / (a + 1e-12))
+    n = max(1, int(look * SR))
+    g = minimum_filter1d(g0, size=2 * n + 1)
+    g = uniform_filter1d(minimum_filter1d(g, size=int(release * SR)), size=n)
+    g = np.minimum(g, g0)  # a suavização nunca deixa passar pico
+    y = x * (g[:, None] if x.ndim == 2 else g)
+    return np.clip(y, -ceil, ceil)
+
+
+def normalize(x, target=-14.0, peak_db=-1.5, sr=SR):
+    """Leva a mixagem a `target` LUFS (pyloudnorm) com teto de pico; sem pyloudnorm, devolve como está."""
+    lu = loudness(x, sr)
+    if lu is None or not np.isfinite(lu):
+        return x, None
+    y = x
+    for _ in range(3):  # o limitador baixa um pouco o LUFS; corrige em até 3 passadas
+        y = limiter(y * 10 ** ((target - lu) / 20), peak_db)
+        lu = loudness(y, sr)
+        if abs(lu - target) < .3:
+            break
+    return y, lu
+
+
 def mix(tl, voz, sr_voz):
     dur = tl["dur"]
     n = int(dur * SR)
     vo = signal.resample_poly(voz, SR, sr_voz) if sr_voz != SR else voz
-    vo = hp(vo, 80)
-    vo = vo / (np.max(np.abs(vo)) + 1e-9) * .9
+    vo = voice_chain(vo)
     VO = np.zeros(n); VO[: min(n, len(vo))] = vo[:n]
     music = drone(dur)
-    venv = lp(np.abs(VO), 6); duck = 1 - .6 * np.clip(venv / .05, 0, 1)
+    duck = ducking(VO, depth=tl.get("trilha_duck", .6))
     sfx = auto_sfx(tl, dur)
     m = VO + music * tl.get("trilha_ganho", .16) * duck + sfx * .6
     m = m / (np.max(np.abs(m)) + 1e-9) * .89
