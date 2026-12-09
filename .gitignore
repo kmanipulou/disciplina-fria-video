@@ -4,3 +4,4 @@ output/*/_build/
 output/*/stills/
 assets/voz/teste.wav
 .venv/
+assets/voz/candidatos/
