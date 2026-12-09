@@ -8,6 +8,7 @@ qwen-tts
 # alinhamento palavra a palavra (stable-ts MIT + faster-whisper MIT)
 stable-ts[fw]
 faster-whisper
+av<19  # av 19 quebra o faster-whisper 1.2.1 (open() metadata_errors)
 # mixagem (Pedalboard GPL-3, uso interno) e volume (pyloudnorm MIT)
 pedalboard
 pyloudnorm
