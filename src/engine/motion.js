@@ -96,7 +96,8 @@ const ELEMENTOS = {
     const pop = 1 + .08 * Math.exp(-Math.max(0, lt - dur) * 8) * (lt > dur ? 1 : 0);
     if (e.rotulo) text(ctx, e.rotulo, 540, 300, fitSize(ctx, e.rotulo, 800, 44), GRAY);
     ctx.save(); ctx.translate(540, 440); ctx.scale(pop, pop);
-    text(ctx, `${e.prefixo || ''}${v.toLocaleString('pt-BR')}${e.sufixo || ''}`, 0, 0, 150, WHITE); ctx.restore();
+    const num = e.milhar === false ? String(v) : v.toLocaleString('pt-BR');  // milhar:false para anos (1948)
+    text(ctx, `${e.prefixo || ''}${num}${e.sufixo || ''}`, 0, 0, 150, WHITE); ctx.restore();
   },
 
   // degraus que sobem com um ponto pulando (minimalistic-graphics)

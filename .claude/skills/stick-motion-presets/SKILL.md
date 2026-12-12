@@ -59,7 +59,7 @@ Fonte da verdade: `assets/stick/repertorio.json` (descrição, emoção, adereç
 | `relogio` | `x`, `y`, `r`, `velocidade` | tique por segundo |
 | `calendario` | `texto`, `cabecalho`, `periodo`, `vezes` (0 = não vira), `rotulo` | folha virando |
 | `assinatura` | `rotulo`, `duracao` | caneta |
-| `contador` | `de`, `ate`, `prefixo`, `sufixo`, `rotulo`, `duracao` | tiques |
+| `contador` | `de`, `ate`, `prefixo`, `sufixo`, `rotulo`, `duracao`, `milhar` (`false` para anos: 1948, não 1.948) | tiques |
 | `grafico` | `de`, `ate`, `rotulo`, `prefixo`, `sufixo`, `duracao` | riser |
 | `barra` | `rotulo`, `valor`, `ate` (0-1), `duracao` | riser |
 | `degraus` | `n` | tiques |
